@@ -1,0 +1,21 @@
+ID,Nombre,Sector,Ciudad,Score,Prioridad,Ticket_Min,Ticket_Max,Señal_Oportunidad,Servicios_BUAS,Enfoque_Acercamiento,Primer_Paso
+1,Local de Ensayo,Hostelería y Gastronomía,Murcia,95,A+,8000,18000,Apertura 2026 + Michelin + sin web,branding|web|comunicacion|estrategia,Mockup carta/menú presencial,Reservar mesa y entregar mockup
+2,Caprichos del Paladar,Alimentación y Bebidas,Murcia,93,A+,6000,14000,Nuevo producto Crujientes para público joven,packaging|branding|web|comunicacion,Mockup packaging físico,Comprar producto + diseñar mockup packaging
+3,Barahonda,Vino y Gastronomía,Yecla (Murcia),92,A+,10000,25000,1ª Estrella Michelin 2026 + nueva DOP Yecla,packaging|branding|web|comunicacion|estrategia,Etiqueta mockup en botella real,Visitar bodega con etiqueta mockup
+4,Maminat,Cosmética y Bienestar,Comunidad Valenciana,90,A,8000,20000,Preparada para gran distribución,packaging|branding|web|estrategia,Mockup PLV para lineal,Enviar render PLV a Natalia Olmo
+5,Noches del Camino,Cultura y Eventos,Caravaca (Murcia),88,A,6000,15000,Mejor Nuevo Festival España + 15K asistentes,branding|comunicacion|web|eventos,Caso Brut! + diagnóstico gratis,Contactar Ayto. Caravaca
+6,Alkacil (Agrolarrosa),Alimentación y Bebidas,Murcia,85,A,4000,10000,Conservas gourmet en Salón Gourmets,packaging|branding|web,Antes/después packaging,Comprar producto + diseñar mockup
+7,Demo,Hostelería y Gastronomía,Murcia,84,A,5000,12000,Nuevo Recomendado Michelin 2026,branding|web|comunicacion,Felicitación + wireframe web,Reservar mesa + entregar propuesta
+8,Tándem,Hostelería y Gastronomía,Murcia,82,A,4000,9000,Nuevo Bib Gourmand Michelin 2026,branding|web|comunicacion,Pack Bib Gourmand conjunto,Visitar restaurante + pack propuesta
+9,Bodegas Luzón,Vino y Spirits,Jumilla (Murcia),80,A,5000,15000,Patrón renovación etiquetas,packaging|branding|web,Caso Jumo + mockup etiqueta,Visitar bodega en Jumilla
+10,Zarro Vermut,Vino y Spirits,Madrid,79,B+,6000,15000,3 nuevos vermuts en 2026,packaging|branding|estrategia,Caso Jumo sistema modular,Email con caso Jumo + mockup
+11,Loreto,Hostelería y Gastronomía,Jumilla (Murcia),78,B+,3000,7000,Nuevo Bib Gourmand Michelin 2026,branding|web,Pack Bib Gourmand con Tándem,Visitar en Jumilla
+12,Conservas Nicola,Alimentación y Bebidas,Murcia,77,B+,4000,10000,Marca propia premium reciente,packaging|branding|web,Comparativa visual packaging,Visitar en Murcia
+13,Kappou Makoto,Hostelería y Gastronomía,Murcia,76,B+,4000,9000,Nuevo Recomendado Michelin 2026,branding|web,Mockup menú estética japonesa,Reservar mesa
+14,Black Taurus,Hostelería y Gastronomía,Valencia,75,B+,5000,12000,Apertura clave 2026 parrilla mediterránea,branding|web|comunicacion,Pieza gráfica concepto fuego,Contactar vía Instagram
+15,Jardín Secreto Murcia,Cultura y Eventos,Murcia,74,B,4000,10000,5ª edición ampliada a 2 jornadas,branding|comunicacion|web,Portfolio Brut! como referencia,Contactar organizadores
+16,Escama,Hostelería y Gastronomía,Valencia,73,B,6000,15000,3er restaurante grupo en expansión,branding|web|estrategia|comunicacion,Workshop arquitectura de marca,Contactar grupo vía web
+17,Bodegas Salzillo,Vino y Spirits,Jumilla (Murcia),72,B,3000,8000,Rediseñó etiquetas Hispalis minimal,packaging|branding,Extensión diseño a toda gama,Visitar bodega en Jumilla
+18,MURO,Hostelería y Gastronomía,Valencia (Marina Port),71,B,5000,12000,Apertura Marina Port Valencia,branding|web|comunicacion,Branding bilingüe turístico,Contactar vía Instagram/web
+19,Impact Foods (Bagazitos),Alimentación y Bebidas,España,70,B,5000,14000,Premio Innoval 2026 Alimentaria,packaging|branding|web|estrategia,Felicitación premio + propuesta,Contactar vía LinkedIn/FIAB
+20,Noches de Sal,Cultura y Eventos,Murcia (costa),68,B,4000,10000,Festival nuevo necesita identidad,branding|comunicacion|web,Pack festivales Murcia,Contactar organizadores
