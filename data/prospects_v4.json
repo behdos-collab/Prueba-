@@ -1,0 +1,1484 @@
+{
+  "meta": {
+    "version": "4.0",
+    "fecha": "2026-11-30",
+    "filtro": "ADN BUAS: founder-led, producto donde diseño es core, problema real identificado",
+    "nota_sackman": "Sackman es CLIENTE actual — fue el arquetipo de referencia, no prospect",
+    "total_prospects": 55,
+    "contactos": "Emails y webs encontrados en búsqueda pública. LinkedIn y emails marcados VERIFICAR requieren visita manual a web/LinkedIn.",
+    "principio_outreach": "No regalar trabajo. Entrar por el problema real que tienen. Mostrar que entiendes lo que pierden."
+  },
+  "prospects": [
+    {
+      "id": 1,
+      "nombre": "Destilería 987",
+      "sector": "destilerias",
+      "tipo": "Microdestilería craft",
+      "ubicacion": "El Bierzo (León)",
+      "web": "destileria987.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Gin Lolipop, gin de Mencía, 2 vermuts nuevos, whisky en hoja de ruta. Nombre = prefijo telefónico local.",
+      "problema_real": "Gama creciente (gin→vermut→whisky) pero cada producto parece de una marca diferente. Sin sistema visual coherente, el retailer no puede exponer como gama.",
+      "servicio_buas": [
+        "packaging_sistema",
+        "branding"
+      ],
+      "entrada": "Estáis creciendo rápido con vermuts y whisky. ¿Cada producto nuevo tiene su propio diseño o hay un sistema que los una como gama?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Gama de gin+vermut+whisky creciendo. BUAS diseña Y produce: sistema completo de packaging (etiqueta, caja, contraetiqueta) sin coordinar 3 proveedores. Ir por packaging sistema para toda la gama.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 2,
+      "nombre": "Destilería Siderit",
+      "sector": "destilerias",
+      "tipo": "Microdestilería premium",
+      "ubicacion": "Arce, Piélagos (Cantabria)",
+      "web": "destileriasiderit.com",
+      "contacto": {
+        "email": "info@destileriasiderit.com",
+        "telefono": "+34 942 801 307",
+        "fundador": "Rubén Leivas y David (apellido parcial)",
+        "linkedin_fundador": "BUSCAR: Rubén Leivas Siderit",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Gin, vodka, vermut, whisky. Exporta 20+ países. Whisky PX Cask Rye ganador World Whiskies Awards 2025. Planean nueva destilería de whisky.",
+      "problema_real": "Producto de nivel internacional (premios, 20+ países) pero la marca no comunica ese nivel. Cuando un importador japonés busca la web, ¿encuentra algo a la altura del whisky?",
+      "servicio_buas": [
+        "branding_refresh",
+        "web_internacional",
+        "packaging_premium"
+      ],
+      "entrada": "Exportáis a 20 países y ganáis World Whiskies Awards. ¿Vuestra web y packaging están a la altura de lo que un importador espera encontrar?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Exportan a 20+ países, premios World Whiskies. Necesitan web internacional y packaging premium que convenza al importador. 6 Awwwards es la credencial perfecta para venderles web.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 3,
+      "nombre": "Destilería de Madrid",
+      "sector": "destilerias",
+      "tipo": "Destilería urbana",
+      "ubicacion": "Madrid",
+      "web": "destileria.madrid",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Gama amplia: gin, vodka, rum, whisky, licores, RTDs artesanales.",
+      "problema_real": "RTDs son segmento nuevo que necesita packaging propio y posicionamiento diferente al resto de la gama. ¿Cada lanzamiento nuevo es consistente con la marca madre?",
+      "servicio_buas": [
+        "packaging_sistema",
+        "web"
+      ],
+      "entrada": "Los RTDs artesanales son un mercado nuevo para vosotros. ¿El packaging de esa línea comunica la misma calidad que vuestros destilados?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Gama amplia con RTDs como nuevo segmento. Necesitan estrategia de arquitectura de marca: que es submarca, que es extensión, como se jerarquiza visualmente. Ir por consultoría estrategica primero.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 4,
+      "nombre": "Clandestina Gin",
+      "sector": "destilerias",
+      "tipo": "Ginebra craft",
+      "ubicacion": "Sevilla",
+      "web": "clandestinagin.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Ignacio Silvera (socio fundador)",
+        "linkedin_fundador": "BUSCAR: Ignacio Silvera Clandestina",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "London Dry Gin contemporary. Oro en San Francisco World Spirits Competition 2026. Nació de 4 amigos con un alambique en un garaje.",
+      "problema_real": "Acaban de ganar oro en SFWSC — eso trae atención internacional. ¿La marca y el packaging están listos para ese nivel de exposición?",
+      "servicio_buas": [
+        "branding",
+        "packaging_premium",
+        "web"
+      ],
+      "entrada": "Enhorabuena por el oro en San Francisco. Eso atrae importadores de todo el mundo. ¿Vuestra marca está preparada para esa mirada internacional?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "4 amigos con oro en San Francisco. Perfil founder-led puro. Quieren hablar con el diseñador, no con un account. El gancho es acceso directo + packaging premium para dar el salto internacional.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 5,
+      "nombre": "La Clandestilería / Gin Roders",
+      "sector": "destilerias",
+      "tipo": "Destilería artesanal",
+      "ubicacion": "Beniflá (Valencia)",
+      "web": "laclandestileria.com",
+      "contacto": {
+        "email": "contacto@laclandestileria.com",
+        "telefono": "962 111 974 / 684 417 972",
+        "fundador": "Álvaro Pérez y Javier Hernández",
+        "linkedin_fundador": "BUSCAR: Álvaro Pérez Clandestilería",
+        "instagram": "@la_clandestileria_tmcd / @gin_roders"
+      },
+      "que_hacen": "Gin artesanal: London Dry, envejecida en roble, edición trufa negra. En Ankorstore y Faire. Salón Gourmets 2024-2025.",
+      "problema_real": "Nació en un garaje, ahora vende wholesale internacional. Múltiples productos (estándar, roble, trufa) necesitan sistema de packaging coherente premium.",
+      "servicio_buas": [
+        "packaging_sistema",
+        "branding",
+        "web_ecommerce"
+      ],
+      "entrada": "Estáis vendiendo en Ankorstore y Faire a nivel internacional. ¿El packaging de vuestra gama (estándar, roble, trufa) cuenta una historia coherente a un comprador que no os conoce?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Valencia = vecinos. Contacto verificado (email+telefono). Venden wholesale internacional en Ankorstore/Faire. BUAS diseña Y produce: pueden hacer packaging completo de 3 gins sin intermediarios.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 6,
+      "nombre": "Destilerías Liber",
+      "sector": "destilerias",
+      "tipo": "Destilería histórica",
+      "ubicacion": "Padul (Granada)",
+      "web": "destileriasliber.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Whisky Embrujo de Granada, gin, rum, vodka. Oro World Whiskies Awards 2023. Uno de los productores de whisky más antiguos de España.",
+      "problema_real": "Productor histórico con premios pero compitiendo contra nuevas destilerías con imagen moderna (Sackman, Siderit). La marca legacy puede parecer anticuada frente a los nuevos.",
+      "servicio_buas": [
+        "branding_refresh",
+        "packaging",
+        "web"
+      ],
+      "entrada": "Sois de los primeros productores de whisky en España y tenéis premios internacionales. Pero las nuevas destilerías están invirtiendo fuerte en imagen. ¿Vuestra marca refleja vuestra historia y calidad?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Productor histórico compitiendo contra nuevos con diseño moderno. Necesitan rebrand que combine heritage con contemporaneidad. Ir por estrategia: auditoría de marca + hoja de ruta antes de rediseño.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 7,
+      "nombre": "Destilerías Acha (Haran Whisky)",
+      "sector": "destilerias",
+      "tipo": "Destilería familiar centenaria",
+      "ubicacion": "Amurrio (Álava)",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Gabriel Acha González",
+        "linkedin_fundador": "BUSCAR: Gabriel Acha",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Whisky de malta Haran, blended Ibar. Empresa centenaria pivotando de licores tradicionales a whisky premium. Exporta a EEUU.",
+      "problema_real": "Empresa de 100+ años pivotando de licores a whisky premium. El heritage es un activo pero el branding probablemente es legacy. Exportar a EEUU exige packaging premium.",
+      "servicio_buas": [
+        "branding_refresh",
+        "packaging_premium"
+      ],
+      "entrada": "Haran es un proyecto ambicioso — whisky premium con más de un siglo de destilación detrás. ¿El packaging y la marca transmiten esa combinación de heritage y modernidad que el mercado americano exige?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Centenarios pivotando a whisky premium para EEUU. Packaging para mercado americano exige nivel premium. BUAS produce packaging: pueden diseño y fabricar la botella/caja de Haran sin intermediarios.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 8,
+      "nombre": "Pepe Albela / Destilería de Vedra",
+      "sector": "destilerias",
+      "tipo": "Destilería artesanal",
+      "ubicacion": "Vedra (Galicia)",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Primer whisky destilado y envejecido en Galicia. Edición limitada 50 botellas numeradas.",
+      "problema_real": "50 botellas numeradas = cada una debe justificar su precio premium. 'Primer whisky gallego' es una historia potentísima. ¿El packaging la cuenta?",
+      "servicio_buas": [
+        "packaging_edicion_limitada",
+        "branding"
+      ],
+      "entrada": "El primer whisky gallego es una historia que se cuenta sola. ¿La botella hace justicia a esa historia o podría ser más?",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "50 botellas numeradas = edición limitada donde cada detalle cuenta. BUAS produce packaging premium: acabados especiales, numeración, caja. Ticket pequeño pero caso de portfolio espectacular.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 9,
+      "nombre": "Santamanía",
+      "sector": "destilerias",
+      "tipo": "Destilería urbana",
+      "ubicacion": "Las Rozas (Madrid)",
+      "web": "destileriamadrid.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Javier Domínguez, Ramón Morillo, Víctor Fraile",
+        "linkedin_fundador": "BUSCAR: Javier Domínguez Santamanía",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Gin, vodka, whisky Mentidero, tónica propia. Inversión 2M€ en nueva destilería. Espacio 'Destilería Abierta' para eventos.",
+      "problema_real": "Gama amplia (gin, vodka, whisky, tónica) = riesgo de inconsistencia visual. Espacio de eventos necesita diseño experiencial. 2M€ invertidos pero ¿la marca está a la altura?",
+      "servicio_buas": [
+        "branding_sistema",
+        "web",
+        "comunicacion_eventos"
+      ],
+      "entrada": "2 millones invertidos en nueva destilería y un espacio de eventos. ¿La marca y la experiencia visual están a la altura de esa inversión?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "2M EUR invertidos, espacio de eventos, gama amplia. Necesitan auditoría de marca y arquitectura visual para que gin, vodka, whisky y tónica se lean como sistema. Ir por estrategia.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 10,
+      "nombre": "Petirroja",
+      "sector": "salsas_condimentos",
+      "tipo": "Startup salsas picantes",
+      "ubicacion": "Alicante/Elche",
+      "web": "petirroja.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Alexandra Pena",
+        "linkedin_fundador": "BUSCAR: Alexandra Pena Petirroja",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Salsas extrapicantes naturales: habanero, jalapeño, Padrón, kimchi. Ganadora Sprint UMH.",
+      "problema_real": "Startup creciendo que necesita packaging que destaque en lineal. Cada nueva salsa añadida sin sistema visual = marca fragmentada.",
+      "servicio_buas": [
+        "branding",
+        "packaging",
+        "web_ecommerce"
+      ],
+      "entrada": "Vuestra gama está creciendo rápido. ¿Tenéis un sistema de packaging que escale con cada nuevo sabor o cada lanzamiento es empezar de cero?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Alicante = LOCAL, fundadora identificada (Alexandra Pena). Coste Murcia vs estudio de Valencia/Madrid. Visita presencial fácil. Ir por packaging sistema para su gama creciente de salsas.",
+      "fuerte_buas": "Coste Murcia"
+    },
+    {
+      "id": 11,
+      "nombre": "Crazy Lizard Hot Sauces",
+      "sector": "salsas_condimentos",
+      "tipo": "Salsas picantes craft",
+      "ubicacion": "Derio (Bizkaia)",
+      "web": "crazylizard.store",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "@crazylizardsauce"
+      },
+      "que_hacen": "Salsas rompedoras: habanero+IPA+maracuyá, mango+habanero, wasabi mayo. Salón Gourmets 2026.",
+      "problema_real": "Productos con actitud pero ¿el packaging lo comunica? Un nombre como Crazy Lizard pide un universo visual potente que se reconozca al instante.",
+      "servicio_buas": [
+        "packaging",
+        "branding"
+      ],
+      "entrada": "Crazy Lizard es un nombre brutal. ¿El packaging lo hace justicia? En un lineal con 50 salsas, ¿se ve a 3 metros que sois vosotros?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Nombre con actitud total, en Salón Gourmets. BUAS diseña Y produce: pueden hacer packaging completo (etiqueta, caja, expositor) para que el lagarto se reconozca a 3 metros en lineal.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 12,
+      "nombre": "Salsa Bastarda",
+      "sector": "salsas_condimentos",
+      "tipo": "Salsa picante artesanal",
+      "ubicacion": "País Vasco",
+      "web": "salsabastarda.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado (dos emprendedores)",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Salsa picante rescatando recetas de balleneros vascos. Fundada por dos emprendedores.",
+      "problema_real": "Historia brutal (balleneros vascos) pero ¿la marca la cuenta? Una historia así merece un packaging y una web que la pongan en valor, no que la dejen en la contraetiqueta.",
+      "servicio_buas": [
+        "branding",
+        "packaging",
+        "web"
+      ],
+      "entrada": "La historia de los balleneros vascos es oro puro para una marca. ¿Vuestro packaging y web la cuentan como merece o se queda en la contraetiqueta?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "2 emprendedores como BUAS. Historia de balleneros vascos = storytelling brutal. El gancho es acceso directo: dos fundadores hablando con dos creativos, sin filtros de agencia.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 13,
+      "nombre": "La Chipotlera",
+      "sector": "salsas_condimentos",
+      "tipo": "Salsas artesanales",
+      "ubicacion": "Segovia",
+      "web": "lachipotlera.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "6 salsas y sales picantes artesanales con productos españoles y ecológicos de su huerta. Publicados en Neo2.",
+      "problema_real": "6 productos de huerta propia = historia real. Pero 6 SKUs sin sistema visual es oportunidad perdida en lineal.",
+      "servicio_buas": [
+        "packaging_sistema",
+        "web_ecommerce"
+      ],
+      "entrada": "6 productos, todos de vuestra huerta. ¿El packaging cuenta esa historia de origen o cada producto va por libre?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "6 productos de huerta propia publicados en Neo2. BUAS diseña Y produce: sistema de packaging que escale con cada nuevo producto sin empezar de cero. Ticket medio-bajo pero recurrente.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 14,
+      "nombre": "Salsas Quietud",
+      "sector": "salsas_condimentos",
+      "tipo": "Salsas artesanales premium",
+      "ubicacion": "Jerez de la Frontera (Cádiz)",
+      "web": "salsasquietud.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Julio Estalella (ingeniero reinventado a los 53)",
+        "linkedin_fundador": "BUSCAR: Julio Estalella",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Salsas picantes fermentadas con ingredientes mediterráneos + vinagre de Jerez. Flagship: Sosegada (jalapeño rojo + naranja amarga + vinagre de Jerez).",
+      "problema_real": "Producto premium con historia (Jerez, fermentación, Mediterráneo) pero la identidad visual probablemente no lo transmite. Vende en gourmet, aeropuertos, online — necesita sistema visual multicanal.",
+      "servicio_buas": [
+        "branding",
+        "packaging",
+        "web_ecommerce"
+      ],
+      "entrada": "Vuestra salsa con vinagre de Jerez es un concepto premium que merece una marca premium. ¿El packaging comunica esa diferencia cuando está al lado de salsas a 3€?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Fundador reinventado a los 53, producto premium con vinagre de Jerez. Perfil founder-led. El gancho es acceso directo al creativo: Julio Estalella quiere hablar con quien diseña, no con un comercial.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 15,
+      "nombre": "Doctor Salsas",
+      "sector": "salsas_condimentos",
+      "tipo": "Salsas picantes y snacks",
+      "ubicacion": "Ogíjares (Granada)",
+      "web": "doctorsalsas.com",
+      "contacto": {
+        "email": "info@salsasierranevada.com",
+        "telefono": "858 12 23 37 / 900 00 11 48",
+        "fundador": "Carlos Carvajal",
+        "linkedin_fundador": "BUSCAR: Carlos Carvajal Doctor Salsas",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Salsas picantes, mezclas de especias, snacks (jalapeño, habanero, Carolina Reaper, chipotle). Gift boxes, ediciones limitadas. Salón Gourmets 2025.",
+      "problema_real": "10+ SKUs con gift boxes y ediciones limitadas pero sin sistema visual coherente. 'Doctor Salsas' como nombre pide una identidad visual fuerte que probablemente no tiene.",
+      "servicio_buas": [
+        "packaging_sistema",
+        "branding",
+        "web_ecommerce"
+      ],
+      "entrada": "Tenéis más de 10 productos y gift boxes. ¿El packaging funciona como sistema o cada producto se diseñó por separado?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "10+ SKUs + gift boxes + Salón Gourmets. Necesitan sistema visual que unifique todo. BUAS diseña Y produce: pueden hacer desde etiqueta hasta caja de regalo y expositor de feria.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 16,
+      "nombre": "Zales & Rego",
+      "sector": "salsas_condimentos",
+      "tipo": "Casa gastronómica curada",
+      "ubicacion": "Alcorcón (Madrid)",
+      "web": "NO ENCONTRADA",
+      "contacto": {
+        "email": "VERIFICAR — empresa Miapuccia S.L.",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR: Zales Rego Miapuccia",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "38+ referencias numeradas en ediciones limitadas (160 uds): salsas BBQ, adobo chipotle, mermelada de piparra, mantequilla de miel, cecina wagyu.",
+      "problema_real": "38 productos premium, todos numerados, CERO presencia digital. Invisible fuera de ferias gastronómicas. Producto excepcional sin web, sin ecommerce, sin marca visible online.",
+      "servicio_buas": [
+        "branding_completo",
+        "web_ecommerce",
+        "packaging_sistema"
+      ],
+      "entrada": "38 referencias numeradas, todas premium. Pero si no estoy en una feria, no puedo encontraros. ¿Cuántas ventas directas estáis perdiendo por no tener presencia online?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "38 productos premium, CERO presencia online. Oportunidad enorme: branding completo + web ecommerce desde cero. 6 Awwwards demuestra que la web será de primer nivel. Ticket alto.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 17,
+      "nombre": "B3tter Foods",
+      "sector": "salsas_condimentos",
+      "tipo": "Snacks saludables",
+      "ubicacion": "Girona / Barcelona",
+      "web": "b3tterfoods.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Adrià Cruz + Álex Boisset",
+        "linkedin_fundador": "BUSCAR: Adrià Cruz B3tter / Álex Boisset B3tter",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Barritas energéticas, granolas, cremas de cacao. Todo endulzado solo con dátiles. Fundada 2021.",
+      "problema_real": "Pasando de startup a lineal de supermercado. Necesitan packaging que comunique 'placer + salud' sin parecer ni golosina ni farmacia, y PLV para retail.",
+      "servicio_buas": [
+        "packaging",
+        "PLV_expositores",
+        "web"
+      ],
+      "entrada": "Estáis entrando en retail. ¿El packaging comunica placer y salud sin parecer ni golosina ni suplemento? Porque en lineal, tenéis 2 segundos.",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Startup entrando en retail. Necesitan PLV/expositores para supermercados. BUAS produce PLV real: expositores, displays, material de punto de venta. No solo diseño, tambien fabricación.",
+      "fuerte_buas": "Producción real"
+    },
+    {
+      "id": 18,
+      "nombre": "Plesh",
+      "sector": "salsas_condimentos",
+      "tipo": "Snacks funcionales",
+      "ubicacion": "Barcelona",
+      "web": "plesh.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Barritas y grajeas de chocolate sin azúcares, fibras vegetales anti-picos glucosa.",
+      "problema_real": "Producto funcional + chocolate = dualidad difícil de comunicar en packaging. Si parece medicamento, nadie lo compra por placer. Si parece golosina, no comunica el beneficio.",
+      "servicio_buas": [
+        "branding",
+        "packaging",
+        "web"
+      ],
+      "entrada": "¿Vuestro packaging resuelve la dualidad placer/salud? Porque si parece un suplemento, perdéis la compra impulsiva. Y si parece golosina, perdéis el argumento de salud.",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Chocolate funcional = reto de comunicación. Necesitan estrategia antes de diseño: definir posicionamiento que resuelva dualidad placer/salud. Ir por workshop de estrategia.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 19,
+      "nombre": "NaturSnacks",
+      "sector": "salsas_condimentos",
+      "tipo": "Snacks deshidratados",
+      "ubicacion": "Valladolid",
+      "web": "natursnacks.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Frutas deshidratadas a mano (mango, pera, kiwi, manzana, naranja). 100% natural, sin azúcar.",
+      "problema_real": "Producto artesanal premium compitiendo contra fruta deshidratada industrial a mitad de precio. Sin packaging premium, el consumidor no ve la diferencia.",
+      "servicio_buas": [
+        "packaging",
+        "branding"
+      ],
+      "entrada": "Deshidratáis a mano, sin azúcar ni aditivos. Pero si el packaging parece el mismo que el industrial de supermercado, el consumidor no pagará la diferencia.",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Producto artesanal premium compitiendo contra industrial. BUAS diseña Y produce packaging que justifique el precio premium visualmente. Ticket bajo pero sector interesante.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 20,
+      "nombre": "Bodegas Viña Elena",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega familiar DOP Jumilla",
+      "ubicacion": "Jumilla (Murcia)",
+      "web": "vinaelena.com",
+      "contacto": {
+        "email": "info@vinaelena.com",
+        "telefono": "+34 968 781 340",
+        "fundador": "Familia Pacheco (Elena Pacheco, generación actual)",
+        "linkedin_fundador": "BUSCAR: Elena Pacheco Viña Elena",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Monastrell de secano, Bruma del Estrecho. Elogiada por Jancis Robinson, premios Decanter.",
+      "problema_real": "Críticas internacionales de primer nivel (Jancis Robinson) pero packaging y web que no reflejan ese posicionamiento premium. Bruma del Estrecho es un vino espectacular con identidad visual anticuada.",
+      "servicio_buas": [
+        "packaging_etiquetas",
+        "web_premium",
+        "branding_refresh"
+      ],
+      "entrada": "Jancis Robinson habla de vuestros vinos. ¿La etiqueta y la web están al nivel de esa reputación cuando un importador os busca?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Jumilla = 80km de Murcia. Jancis Robinson los menciona. Coste Murcia: misma calidad que estudio de Madrid al 60%, y pueden ir a la bodega en 1 hora. Visita presencial con analisis de etiquetas.",
+      "fuerte_buas": "Coste Murcia"
+    },
+    {
+      "id": 21,
+      "nombre": "Bodegas Castaño",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega familiar DOP Yecla",
+      "ubicacion": "Yecla (Murcia)",
+      "web": "bodegascastano.com",
+      "contacto": {
+        "email": "info@bodegascastano.com",
+        "telefono": "+34 968 791 115",
+        "fundador": "Familia Castaño",
+        "linkedin_fundador": "BUSCAR: Castaño bodega Yecla",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Monastrell, Cepas Viejas, Casa de la Cera premium. Tienda física. Amplia gama.",
+      "problema_real": "Gama amplia de SKUs con diseño de etiquetas inconsistente entre líneas. Web de enoturismo podría ser mucho más fuerte — tienen tienda física que podría vender más online.",
+      "servicio_buas": [
+        "packaging_sistema",
+        "web_enoturismo"
+      ],
+      "entrada": "Tenéis una gama amplia con líneas premium como Casa de la Cera. ¿Las etiquetas de cada línea comunican una jerarquía clara o el consumidor no sabe cuál es vuestra referencia top?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Yecla = LOCAL. Gama amplia con líneas premium (Casa de la Cera). Necesitan jerarquía visual clara entre líneas. BUAS produce las etiquetas: diseño + impresión sin intermediarios.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 22,
+      "nombre": "Bodegas Silvano García",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega + vermutería DOP Jumilla",
+      "ubicacion": "Jumilla (Murcia)",
+      "web": "silvanogarcia.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Vinos Monastrell, Etiqueta Negra, Colección Divina, Blue, además de vermuts. Presentes en FITUR 2025.",
+      "problema_real": "Gama amplia (vinos + vermuts) sin sistema visual unificado. Los vermuts son categoría creciente que necesita packaging propio y diferenciado.",
+      "servicio_buas": [
+        "packaging_sistema",
+        "branding"
+      ],
+      "entrada": "Vinos y vermuts son dos mundos. ¿Vuestro packaging conecta ambas gamas como parte de la misma familia o parecen marcas diferentes?",
+      "prioridad": "B+",
+      "local": true,
+      "comentario": "Jumilla = LOCAL. Vinos + vermuts son dos categorías diferentes que necesitan conectar. BUAS como estudio local que entiende el sector vinícola murciano. Coste competitivo vs Madrid.",
+      "fuerte_buas": "Coste Murcia"
+    },
+    {
+      "id": 23,
+      "nombre": "Bodega Balcona",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega DOP Bullas",
+      "ubicacion": "Bullas (Murcia)",
+      "web": "bodegabalcona.com",
+      "contacto": {
+        "email": "info@bodegabalcona.com",
+        "telefono": "+34 609 104 111",
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Vinos DOP Bullas. Enoturismo con visitas.",
+      "problema_real": "DOP Bullas es menos conocida que Jumilla/Yecla. Necesita diferenciación a través de marca y packaging. El enoturismo es oportunidad pero necesita web y sistema de reservas.",
+      "servicio_buas": [
+        "branding",
+        "web_enoturismo",
+        "packaging"
+      ],
+      "entrada": "DOP Bullas tiene menos visibilidad que Jumilla o Yecla. ¿Vuestra marca ayuda a diferenciarse o se diluye en lo genérico de la denominación?",
+      "prioridad": "B",
+      "local": true,
+      "comentario": "Bullas = LOCAL (1h de Murcia). DOP menos conocida = más necesidad de diferenciación por diseño. Coste Murcia + proximidad. Ir por web de enoturismo + etiquetas.",
+      "fuerte_buas": "Coste Murcia"
+    },
+    {
+      "id": 24,
+      "nombre": "Bodegas Alceño",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega histórica DOP Jumilla",
+      "ubicacion": "Jumilla (Murcia)",
+      "web": "alceno.com",
+      "contacto": {
+        "email": "info@alceno.com",
+        "telefono": "+34 968 780 142",
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "La bodega comercial más antigua de DOP Jumilla. Vinos de Monastrell.",
+      "problema_real": "Heritage de 'más antigua de Jumilla' es un activo enorme. Pero heritage sin modernización visual = anticuado. Las bodegas nuevas con diseño moderno le comen mercado joven.",
+      "servicio_buas": [
+        "branding_refresh",
+        "packaging_etiquetas"
+      ],
+      "entrada": "Sois la bodega más antigua de Jumilla — eso es un activo único. Pero si la etiqueta y la web no combinan ese heritage con modernidad, perdéis al consumidor de 30-40 años.",
+      "prioridad": "B+",
+      "local": true,
+      "comentario": "Jumilla = LOCAL. 'Mas antigua de Jumilla' es un claim potente pero necesita estrategia para combinar heritage + modernidad. Ir por auditoría de marca antes de proponer rediseño.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 25,
+      "nombre": "Parajes del Valle",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega exportadora DOP Jumilla",
+      "ubicacion": "Jumilla (Murcia)",
+      "web": "NO ENCONTRADA",
+      "contacto": {
+        "email": "export@parajesdelvalle.es",
+        "telefono": "+34 968 782 977",
+        "fundador": "María Jover (enóloga)",
+        "linkedin_fundador": "BUSCAR: María Jover Parajes del Valle",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Monastrell DOP Jumilla. Exportan a Suecia (Systembolaget) e internacionalmente.",
+      "problema_real": "Exportan internacionalmente pero NO TIENEN WEB. Los vinos se venden en Systembolaget pero la marca no tiene casa digital. Fundamental.",
+      "servicio_buas": [
+        "web",
+        "branding",
+        "packaging"
+      ],
+      "entrada": "Vendéis en Systembolaget y exportáis a varios países. Pero si un comprador busca vuestra marca online, no encuentra nada. ¿Cuántas oportunidades se pierden así?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Jumilla = LOCAL, exportan a Systembolaget PERO no tienen web. Caso urgente. 6 Awwwards es la credencial perfecta: 'os hacemos una web que este a la altura de vuestro vino en Suecia'.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 26,
+      "nombre": "Casa Boquera",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega + hotel boutique",
+      "ubicacion": "Yecla (Murcia)",
+      "web": "NO ENCONTRADA",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": "605 405 040",
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Producción boutique de vinos + hotel/enoturismo. Concepto integrado bodega-alojamiento.",
+      "problema_real": "Hotel + bodega es un concepto premium que necesita marca unificada: web con reservas, packaging, señalética, experiencia visual coherente. Sin web visible = invisible para el turista.",
+      "servicio_buas": [
+        "branding_completo",
+        "web_reservas",
+        "packaging"
+      ],
+      "entrada": "Un hotel con bodega propia es una experiencia premium. Pero si no os encuentro online cuando busco 'enoturismo Yecla', esa experiencia no existe para el 90% del público.",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Yecla = LOCAL. Hotel+bodega sin presencia web. Branding completo desde cero: marca, web con reservas, packaging, señalética. Ticket alto, proyecto integral. Visita presencial obligada.",
+      "fuerte_buas": "Coste Murcia"
+    },
+    {
+      "id": 27,
+      "nombre": "Deortegas",
+      "sector": "bodegas_aove",
+      "tipo": "Almazara ecológica",
+      "ubicacion": "Yecla (Murcia)",
+      "web": "deortegas.com",
+      "contacto": {
+        "email": "info@deortegas.com",
+        "telefono": "+34 968 969 644",
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "AOVE ecológico certificado, variedad Cornicabra. Usado por chefs de alta gastronomía. Ruta del vino de Yecla.",
+      "problema_real": "AOVE ecológico premium usado en alta gastronomía pero ¿la marca y packaging reflejan ese nivel? Oleoturismo es oportunidad sin explotar (están en ruta de Yecla).",
+      "servicio_buas": [
+        "packaging_premium",
+        "web",
+        "branding"
+      ],
+      "entrada": "Chefs de alta gastronomía usan vuestro aceite. ¿El packaging transmite esa calidad cuando el consumidor lo ve en tienda?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Yecla = LOCAL. AOVE eco para alta gastronomía. BUAS diseña Y produce packaging premium: botella, etiqueta, caja regalo. Oleoturismo + ruta de Yecla = oportunidad web.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 28,
+      "nombre": "Bodegas Carchelo",
+      "sector": "bodegas_aove",
+      "tipo": "Bodega artesanal DOP Jumilla",
+      "ubicacion": "Jumilla (Murcia)",
+      "web": "carchelo.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Bodega pequeña y artesanal. Vinos de Monastrell. DOP Jumilla.",
+      "problema_real": "A 80km de Murcia. DOP Yecla renovando imagen = presión competitiva para Jumilla. Si la competencia moderniza y vosotros no, perdéis cuota.",
+      "servicio_buas": [
+        "packaging_etiquetas",
+        "web_enoturismo"
+      ],
+      "entrada": "Las bodegas de alrededor están renovando imagen. ¿Vuestras etiquetas y web os posicionan entre las modernas o entre las que se quedan atrás?",
+      "prioridad": "B+",
+      "local": true,
+      "comentario": "Jumilla = LOCAL (80km). Presion competitiva de bodegas que modernizan. Coste Murcia = pueden actualizar etiquetas a precio competitivo. BUAS produce las etiquetas completas.",
+      "fuerte_buas": "Coste Murcia"
+    },
+    {
+      "id": 29,
+      "nombre": "Olivapalacios",
+      "sector": "bodegas_aove",
+      "tipo": "AOVE premium premiado",
+      "ubicacion": "Almagro (Ciudad Real)",
+      "web": "olivapalacios.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": "+34 926 882 014",
+        "fundador": "Familia (30+ años)",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "AOVE más premiado del mundo 4 años consecutivos. DOP Aceite Campo de Calatrava. En El Corte Inglés.",
+      "problema_real": "AOVE más premiado del mundo pero la presencia digital y el branding no lo reflejan. En El Corte Inglés pero sin presencia DTC fuerte. Vende en retail pero ¿cuánto pierde en margen por no tener canal directo?",
+      "servicio_buas": [
+        "web_ecommerce",
+        "branding_refresh",
+        "campañas"
+      ],
+      "entrada": "Sois el AOVE más premiado del mundo. ¿Vuestra web y marca reflejan eso cuando alguien os busca, o parece una marca más de aceite?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "AOVE más premiado del mundo 4 años seguidos. Presencia digital pobre. 6 Awwwards demuestra que la web estará al nivel de sus premios. Ticket alto: web ecommerce + branding refresh.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 30,
+      "nombre": "Vida Trashumante",
+      "sector": "bodegas_aove",
+      "tipo": "AOVE premium orgánico",
+      "ubicacion": "Jaén",
+      "web": "vidatrashumante.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "AOVE premium orgánico. Packaging 'La Oveja' premiado ARCAPACK 2025 (oro) y EVOOLEUM (oro sostenibilidad).",
+      "problema_real": "Ya invierten en diseño premium (premios de packaging). Necesitan web a la altura de ese packaging, ediciones especiales, PLV para retail.",
+      "servicio_buas": [
+        "web_premium",
+        "PLV_expositores",
+        "ediciones_especiales"
+      ],
+      "entrada": "Vuestro packaging ganó oro en ARCAPACK y EVOOLEUM. ¿La web y la presencia en tienda están al mismo nivel o el packaging brilla solo?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Ya ganaron premios de packaging = valoran diseño. Necesitan web premium y PLV para retail. 6 Awwwards para la web, Producción real para PLV/expositores en tienda.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 31,
+      "nombre": "DOP Yecla (Consejo Regulador)",
+      "sector": "bodegas_aove",
+      "tipo": "Denominación de Origen",
+      "ubicacion": "Yecla (Murcia)",
+      "web": "yeclavino.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "N/A — Consejo Regulador",
+        "linkedin_fundador": "BUSCAR: director/gerente DOP Yecla",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Renovaron imagen: nuevo logo, sello, etiquetas, manual. Bodegas miembros adaptándose.",
+      "problema_real": "La renovación está hecha pero las bodegas individuales necesitan adaptar etiquetas y materiales al nuevo estándar. BUAS como estudio de implementación para bodegas miembros.",
+      "servicio_buas": [
+        "packaging_adaptacion",
+        "campañas"
+      ],
+      "entrada": "Acabáis de renovar imagen. ¿Las bodegas miembros tienen servicio de adaptación de etiquetas y materiales al nuevo estándar o cada una va por su cuenta?",
+      "prioridad": "B+",
+      "local": true,
+      "comentario": "Yecla = LOCAL. No es un prospect directo sino puerta de entrada: si el Consejo recomienda a BUAS, las bodegas miembros llegan solas. Ir por propuesta de servicio de adaptación para miembros.",
+      "fuerte_buas": "Producción real"
+    },
+    {
+      "id": 32,
+      "nombre": "Hejul",
+      "sector": "bodegas_aove",
+      "tipo": "AOVE premium",
+      "ubicacion": "España",
+      "web": "hejul.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "AOVE premium. Oro en diseño EVOOLEUM Packaging Awards 2025.",
+      "problema_real": "Ganaron premio de packaging = valoran diseño. ¿La web y las campañas están al mismo nivel o el packaging va solo?",
+      "servicio_buas": [
+        "web",
+        "campañas"
+      ],
+      "entrada": "Enhorabuena por el EVOOLEUM. El packaging es espectacular. ¿La web y la comunicación están a la misma altura?",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Ganaron EVOOLEUM = valoran diseño. Web y campañas son el complemento natural del packaging premiado. 6 Awwwards como credencial digital.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 33,
+      "nombre": "La Sabia Madrid",
+      "sector": "cosmetica",
+      "tipo": "Perfumería de nicho",
+      "ubicacion": "Madrid",
+      "web": "lasabiamadrid.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Fragancias nicho (2025). 5 perfumes unisex veganos inspirados en los vientos de la Península. En Neo2, Marie Claire.",
+      "problema_real": "Marca nueva con concepto potente pero necesita packaging que se sienta en las manos, no solo que se vea bien en foto. En perfumería, el envase ES la experiencia.",
+      "servicio_buas": [
+        "packaging_premium",
+        "web",
+        "branding"
+      ],
+      "entrada": "Los vientos de la Península son un concepto brutal. Cuando alguien coge vuestro frasco, ¿siente esa historia? Porque en perfumería nicho, el envase es la primera experiencia.",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Marca nueva (2025), 5 perfumes con concepto potente (vientos). En perfumería el envase ES la marca. BUAS diseña Y produce: frasco, caja, acabados premium sin intermediarios.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 34,
+      "nombre": "Maar Fragrances",
+      "sector": "cosmetica",
+      "tipo": "Perfumería natural",
+      "ubicacion": "Vila-seca (Tarragona)",
+      "web": "maar.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Marina García Gutiérrez (CEO, fundadora a los 31 en 2019)",
+        "linkedin_fundador": "BUSCAR: Marina García Maar Fragrances",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Perfumería natural/vegana (~80% aceites esenciales naturales). Inspiración mediterránea.",
+      "problema_real": "Compitiendo contra Byredo/Penhaligon's. Packaging debe comunicar artesanía y origen mediterráneo para diferenciarse en retail nicho y exportación.",
+      "servicio_buas": [
+        "packaging_premium",
+        "branding",
+        "web"
+      ],
+      "entrada": "80% esencias naturales y origen mediterráneo son vuestra diferencia. ¿El packaging comunica eso cuando estáis al lado de Byredo en el expositor?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Fundadora joven (Marina). Perfumeria natural compitiendo contra Byredo. Acceso directo al creativo: Marina habla con Alberto, no con un account de agencia.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 35,
+      "nombre": "Vera & the Birds",
+      "sector": "cosmetica",
+      "tipo": "Cosmética natural",
+      "ubicacion": "Elche (Alicante)",
+      "web": "veraandthebirds.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Alex L. Capitelli",
+        "linkedin_fundador": "BUSCAR: Alex Capitelli Vera Birds",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Cosmética natural vegana. Skincare, solar. En farmacias, Women'Secret, online.",
+      "problema_real": "Escalando de DTC a multicanal (farmacias, retail). Necesita PLV/expositores consistentes, packaging adaptado a cada canal, campañas retail.",
+      "servicio_buas": [
+        "PLV_expositores",
+        "packaging",
+        "campañas"
+      ],
+      "entrada": "Estáis en farmacias y Women'Secret. ¿Tenéis PLV propio o dependéis de que cada tienda os coloque donde quiera? Sin expositor, el producto se pierde.",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Elche = LOCAL (Levante). En farmacias y Women'Secret = necesitan PLV profesional urgente. BUAS produce PLV real: expositores, displays, material punto de venta para cada canal.",
+      "fuerte_buas": "Producción real"
+    },
+    {
+      "id": 36,
+      "nombre": "Lico Cosmetics",
+      "sector": "cosmetica",
+      "tipo": "Ingeniería cosmética",
+      "ubicacion": "Sevilla",
+      "web": "licocosmetics.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Estefanía Ferrer (ingeniera química)",
+        "linkedin_fundador": "BUSCAR: Estefanía Ferrer Lico Cosmetics",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Skincare y haircare 'ingeniería cosmética'. De 6M€ a 8.5M€ (2024), objetivo 17M€. Expandiendo a Portugal. Embajadora: Samantha Vallejo-Nájera.",
+      "problema_real": "Crecimiento x3 planificado + expansión a haircare + Portugal. Cada nueva línea necesita arquitectura de marca clara. ¿El packaging de haircare es coherente con skincare?",
+      "servicio_buas": [
+        "branding_arquitectura",
+        "packaging_sistema",
+        "campañas"
+      ],
+      "entrada": "De 6 a 17 millones, nuevo haircare, Portugal. ¿La arquitectura de marca escala con ese crecimiento o cada línea nueva se diseña sobre la marcha?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "De 6M a 17M, haircare nuevo, Portugal. Necesitan arquitectura de marca: como conviven skincare y haircare, que cambia para Portugal. Strategy-first antes de cualquier diseño.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 37,
+      "nombre": "Eleven Obi",
+      "sector": "cosmetica",
+      "tipo": "Cosmética orgánica premium",
+      "ubicacion": "Madrid",
+      "web": "elevenobi.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Alain Valiente (creador)",
+        "linkedin_fundador": "BUSCAR: Alain Valiente Eleven Obi",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Skincare orgánico premium. Usada por la Reina Letizia. Cobertura en Hola, Grazia. The Dieline destacó su packaging.",
+      "problema_real": "Endorsement real y prensa de primer nivel. The Dieline les destacó = valoran diseño. Pero siguen siendo marca pequeña. ¿Web y ecommerce capitalizan toda esa prensa?",
+      "servicio_buas": [
+        "web_ecommerce",
+        "campañas",
+        "packaging"
+      ],
+      "entrada": "Hola, Grazia, The Dieline... generáis cobertura de primer nivel. ¿Vuestra web convierte todo ese tráfico de prensa en ventas o se queda en visitas?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "The Dieline les destacó = entienden diseño. Necesitan web que convierta toda la prensa en ventas. 6 Awwwards demuestra que BUAS hace webs de primer nivel.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 38,
+      "nombre": "Banbu",
+      "sector": "cosmetica",
+      "tipo": "Cosmética vegana zero waste",
+      "ubicacion": "León",
+      "web": "banbu.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Rodrigo Folgueira y Verónica Diez",
+        "linkedin_fundador": "BUSCAR: Rodrigo Folgueira Banbu",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Cosmética 100% vegana, packaging minimalista reciclable. Fundada 2021. En crecimiento.",
+      "problema_real": "Entrando en retail = necesita PLV, campañas, web optimizada. Línea de producto creciendo, necesita mantener coherencia visual.",
+      "servicio_buas": [
+        "PLV_expositores",
+        "web",
+        "campañas"
+      ],
+      "entrada": "Estáis creciendo rápido y entrando en más puntos de venta. ¿Tenéis PLV propio o dependéis de cómo os coloque cada tienda?",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Creciendo en retail, necesitan PLV y expositores para tiendas. BUAS produce PLV real: displays reciclables coherentes con su filosofía zero waste.",
+      "fuerte_buas": "Producción real"
+    },
+    {
+      "id": 39,
+      "nombre": "Uvas Frescas",
+      "sector": "cosmetica",
+      "tipo": "Cosmética de uva",
+      "ubicacion": "Haro (La Rioja)",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "Laura Muga Fernández",
+        "linkedin_fundador": "BUSCAR: Laura Muga Uvas Frescas",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Cosmética orgánica de activos de uva (resveratrol, aceite de semilla). Certificada eco. Small-batch.",
+      "problema_real": "Ubicada en Haro (tierra de vino) pero compitiendo en cosmética. Heritage vinícola es un activo diferencial potente pero probablemente no explotado en branding.",
+      "servicio_buas": [
+        "branding",
+        "packaging",
+        "web"
+      ],
+      "entrada": "Cosmética de uva desde Haro — la combinación de terroir vinícola y cosmética natural es una historia brutal. ¿Vuestra marca cuenta esa conexión?",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Haro (La Rioja). Cosmética + terroir vinícola = historia diferencial. Necesitan branding que conecte ambos mundos. Acceso directo: Laura Muga habla con el creativo.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 40,
+      "nombre": "Barahonda (Restaurante)",
+      "sector": "hosteleria",
+      "tipo": "Restaurante estrella Michelin",
+      "ubicacion": "Yecla (Murcia)",
+      "web": "barahonda.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Restaurante en Yecla con nueva estrella Michelin. Gastronomía murciana de autor.",
+      "problema_real": "Estrella Michelin nueva = 10x la atención. Prensa nacional, turismo gastronómico. Si la web y la marca no están listas, se pierde la ola de visibilidad.",
+      "servicio_buas": [
+        "branding",
+        "web_premium",
+        "comunicacion",
+        "campañas"
+      ],
+      "entrada": "Enhorabuena por la estrella. Ahora vais a recibir 10 veces la atención. ¿Vuestra web y marca están preparadas para ese volumen de interés?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Yecla = LOCAL. Estrella Michelin nueva = ventana de oportunidad temporal. Ahora reciben prensa nacional. Web + comunicación urgente. 6 Awwwards como credencial. Ir a comer y proponer.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 41,
+      "nombre": "Sutil",
+      "sector": "hosteleria",
+      "tipo": "Restaurante conceptual nuevo",
+      "ubicacion": "Valencia",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "Fundadores de Raro",
+        "linkedin_fundador": "BUSCAR: fundadores Raro Valencia",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Nuevo proyecto gastronómico de fundadores de Raro. Identidad independiente.",
+      "problema_real": "Restaurante NUEVO. Todo debe estar listo antes de abrir: marca, carta, web, señalética, RRSS. El día de apertura define la percepción.",
+      "servicio_buas": [
+        "branding_completo",
+        "web",
+        "comunicacion"
+      ],
+      "entrada": "Sé que estáis preparando Sutil. ¿Tenéis ya marca, carta, web y señalética? Porque el día de apertura define todo.",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Fundadores de Raro ya entienden el valor del diseño. Proyecto nuevo = todo desde cero antes de apertura. Acceso directo: el chef habla con el diseñador, no con un account.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 42,
+      "nombre": "Mineral",
+      "sector": "hosteleria",
+      "tipo": "Fine dining",
+      "ubicacion": "Barcelona",
+      "web": "NO ENCONTRADA",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "Chef Oliver Peña + sumiller Cristina Losada",
+        "linkedin_fundador": "BUSCAR: Oliver Peña chef Mineral Barcelona",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Fine dining. Ex-equipo Albert Adrià. 'Mejor noticia gastronómica del año en Barcelona'.",
+      "problema_real": "Restaurante nuevo de ex-Adrià. Con ese pedigree, la prensa ya está. Pero sin infraestructura de marca, la oportunidad mediática se desperdicia.",
+      "servicio_buas": [
+        "branding",
+        "web",
+        "comunicacion"
+      ],
+      "entrada": "Con el equipo que tenéis, la prensa viene sola. ¿La marca y la presencia digital están listas para capitalizar esa atención?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Ex-Adria = pedigree top. Restaurante nuevo en Barcelona. 6 Awwwards como credencial digital para un equipo que espera nivel alto. Web + branding.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 43,
+      "nombre": "Caja de Cerillas",
+      "sector": "hosteleria",
+      "tipo": "Gastrobar premiado",
+      "ubicacion": "Chamberí (Madrid)",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": "630 132 414",
+        "fundador": "Chef Enrique Valentí (Hermanos Vinagre)",
+        "linkedin_fundador": "BUSCAR: Enrique Valentí chef",
+        "instagram": "cajadecerillas_madrid"
+      },
+      "que_hacen": "Gastrobar. Mejor Restaurante Nuevo de España 2026 (Tapas Magazine).",
+      "problema_real": "Mejor restaurante nuevo de España pero probablemente sin sistema de marca profesional. Con ese reconocimiento viene atención nacional — hay que estar preparado.",
+      "servicio_buas": [
+        "branding",
+        "web",
+        "comunicacion"
+      ],
+      "entrada": "Mejor restaurante nuevo de España según Tapas Magazine. Eso trae atención de todo el país. ¿Vuestra marca y web están preparadas?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Mejor restaurante nuevo de España. Atención nacional. Necesitan marca y web rápido. Acceso directo: Enrique Valenti quiere hablar con quien diseña, no con intermediarios.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 44,
+      "nombre": "Mecha",
+      "sector": "hosteleria",
+      "tipo": "Restaurante + espacio cultural",
+      "ubicacion": "Salesas (Madrid)",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Local de techos abovedados donde la música es parte de la experiencia gastronómica.",
+      "problema_real": "Concepto experiencial (gastro + música) que necesita marca que transmita esa dualidad. Si la web solo muestra comida, pierden la mitad de su propuesta de valor.",
+      "servicio_buas": [
+        "branding",
+        "web",
+        "comunicacion"
+      ],
+      "entrada": "Música + gastronomía es un concepto que pocos hacen bien. ¿Vuestra marca comunica esa dualidad o parece un restaurante más con playlist?",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Concepto gastro+música = necesitan estrategia de marca que defina como comunicar esa dualidad. Strategy-first: workshop para definir la experiencia de marca antes de diseño.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 45,
+      "nombre": "Althaia Cervecera",
+      "sector": "cerveza_vermut",
+      "tipo": "Cervecería craft premiada",
+      "ubicacion": "Altea (Alicante)",
+      "web": "althaia.beer",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Mayte Pardo (nacida en Murcia, 1983)",
+        "linkedin_fundador": "BUSCAR: Mayte Pardo Althaia",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Cerveza craft más premiada de la Comunitat Valenciana. Ronda de financiación para expansión.",
+      "problema_real": "Expansión con funding = nuevos SKUs, entrada en más retail. Cada nueva cerveza necesita packaging que funcione como sistema. PLV para retail.",
+      "servicio_buas": [
+        "packaging_sistema",
+        "PLV_expositores",
+        "web"
+      ],
+      "entrada": "Estáis creciendo con la ronda de financiación. ¿El sistema de packaging escala con cada nueva cerveza o cada lanzamiento se diseña desde cero?",
+      "prioridad": "A",
+      "local": true,
+      "comentario": "Altea = LOCAL (Levante). Fundadora murciana (Mayte Pardo). Ronda de financiación = dinero para invertir en marca. BUAS diseña Y produce: latas, etiquetas, PLV para nueva fase de crecimiento.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 46,
+      "nombre": "Cervezas Arriaca",
+      "sector": "cerveza_vermut",
+      "tipo": "Cervecería craft grande",
+      "ubicacion": "Yunquera de Henares (Guadalajara)",
+      "web": "arriaca.es",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": "949 330 041",
+        "fundador": "Jesús León (CEO), Roberto León",
+        "linkedin_fundador": "BUSCAR: Jesús León Arriaca",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Mayor cervecería craft española. Nuevo color corporativo + línea desalcoholizada + sin gluten. Rebrand en marcha.",
+      "problema_real": "Rebranding en marcha + 3 nuevas sub-líneas (desalcoholizada, sin gluten, nuevo color). Si cada sub-marca se hace por separado, pierden coherencia de marca madre.",
+      "servicio_buas": [
+        "branding_sistema",
+        "packaging_sistema"
+      ],
+      "entrada": "Estáis rebranding mientras lanzáis desalcoholizada y sin gluten. ¿Hay un sistema visual que conecte todo o cada línea va por su cuenta?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Mayor cervecería craft de España, rebrand en marcha + 3 nuevas líneas. Necesitan arquitectura de marca: como conviven desalcoholizada, sin gluten y la gama clásica. Strategy-first.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 47,
+      "nombre": "Cerveza Mica",
+      "sector": "cerveza_vermut",
+      "tipo": "Cervecería pivotando a sin alcohol",
+      "ubicacion": "Aranda de Duero (Burgos)",
+      "web": "cervezamica.es",
+      "contacto": {
+        "email": "comunicacion@cervezamica.es",
+        "telefono": "947 516 846 / 628 471 168",
+        "fundador": "Juan Cereijo (CEO)",
+        "linkedin_fundador": "BUSCAR: Juan Cereijo Mica",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Pivot total: de cerveza craft a 100% sin alcohol. Pascual Innoventures como accionista principal.",
+      "problema_real": "PIVOT TOTAL a sin alcohol = necesitan rebrand completo. La percepción de 'cerveza craft' debe transformarse en 'bebida sin alcohol premium'. Cambio radical de posicionamiento.",
+      "servicio_buas": [
+        "branding_completo",
+        "packaging",
+        "web",
+        "campañas"
+      ],
+      "entrada": "Un pivot de cerveza craft a 100% sin alcohol es un cambio de identidad total. ¿La marca, el packaging y la comunicación reflejan ya ese nuevo posicionamiento?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Pivot radical a 100% sin alcohol. Rebrand completo necesario. Pascual Innoventures = hay presupuesto. Strategy-first: redefinir posicionamiento y luego ejecutar marca, packaging, web, campañas.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 48,
+      "nombre": "Vermut Zarro",
+      "sector": "cerveza_vermut",
+      "tipo": "Vermut histórico en expansión",
+      "ubicacion": "Fuenlabrada (Madrid)",
+      "web": "elvermutdemadrid.com",
+      "contacto": {
+        "email": "hola@elvermutdemadrid.com",
+        "telefono": "+34 916 904 433",
+        "fundador": "Carlos Muñecas (Director General, Bodegas Sanviver)",
+        "linkedin_fundador": "BUSCAR: Carlos Muñecas Zarro",
+        "instagram": "@vermutzarro"
+      },
+      "que_hacen": "Vermut histórico de Madrid (desde 1968). Expansión rápida: pomelo, desalcoholizado, 3 nuevos vermuts en 2026.",
+      "problema_real": "5+ nuevos SKUs en 2025-2026. El desalcoholizado es categoría nueva para ellos. Cada producto necesita packaging. ¿Hay coherencia en la gama expandida?",
+      "servicio_buas": [
+        "packaging_sistema",
+        "web"
+      ],
+      "entrada": "5 nuevos productos en un año, incluido desalcoholizado. ¿El packaging de cada nuevo vermut se integra en el sistema visual de Zarro o cada uno va por libre?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "5+ nuevos SKUs en un año. Contacto verificado (email+telefono+IG). BUAS diseña Y produce: sistema de packaging que integre cada nuevo vermut en la familia visual Zarro.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 49,
+      "nombre": "Vermut Papatán",
+      "sector": "cerveza_vermut",
+      "tipo": "Vermut artesanal premiado",
+      "ubicacion": "Torreperogil (Jaén)",
+      "web": "NO ENCONTRADA",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "Antonio Caballero (profesor reconvertido)",
+        "linkedin_fundador": "BUSCAR: Antonio Caballero Papatán",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Vermut artesanal. Ganó 'Mejor Vermut del Mundo' en Catavinum. Empresa fundada 2023.",
+      "problema_real": "MEJOR VERMUT DEL MUNDO pero CERO presencia digital. Ni web. Profesor convertido en empresario. Tiene el mejor producto pero la marca no existe online.",
+      "servicio_buas": [
+        "branding_completo",
+        "web_ecommerce",
+        "packaging"
+      ],
+      "entrada": "Mejor vermut del mundo según Catavinum. Pero si alguien lo busca online, no os encuentra. ¿Cuántas ventas directas se pierden cada día?",
+      "prioridad": "A",
+      "local": false,
+      "comentario": "Mejor vermut del mundo pero CERO marca online. Profesor convertido en empresario = perfil founder-led puro. Acceso directo: Antonio Caballero quiere alguien cercano, no una agencia.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 50,
+      "nombre": "Turmeon",
+      "sector": "cerveza_vermut",
+      "tipo": "Vermut premium innovador",
+      "ubicacion": "Morata de Jalón (Zaragoza)",
+      "web": "turmeon.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Vermut con primera etiqueta en movimiento del mercado. Premio Tel Aviv. Nuevo: Turmeon Honey.",
+      "problema_real": "Ya valoran diseño (etiqueta en movimiento). Nuevos productos = nuevos packagings. ¿El concepto 'movimiento' escala a toda la gama?",
+      "servicio_buas": [
+        "packaging",
+        "web"
+      ],
+      "entrada": "La etiqueta en movimiento fue un hit. Pero con nuevos productos como Honey, ¿el concepto escala o se queda en la primera referencia?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Ya invierten en diseño (etiqueta en movimiento). Nuevos productos = oportunidad de packaging. BUAS produce: pueden hacer etiquetas con acabados especiales y movimiento.",
+      "fuerte_buas": "Diseña Y produce packaging"
+    },
+    {
+      "id": 51,
+      "nombre": "Aduga",
+      "sector": "cerveza_vermut",
+      "tipo": "Cerveza sin alcohol funcional",
+      "ubicacion": "Madrid",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Cerveza sin alcohol con beneficios funcionales. En aceleradora Madrid Food Innovation Hub.",
+      "problema_real": "Startup nueva que necesita marca desde cero. 'Cerveza funcional' es un concepto que necesita comunicar beneficio sin parecer medicamento.",
+      "servicio_buas": [
+        "branding",
+        "packaging",
+        "web"
+      ],
+      "entrada": "Cerveza funcional es un concepto que tiene que explicarse bien desde el packaging. Si parece suplemento, nadie la pide en un bar. Si parece cerveza normal, nadie sabe que es funcional.",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Startup en aceleradora = tienen funding pero no marca. Cerveza funcional es un concepto que necesita estrategia de posicionamiento clara antes de packaging. Strategy-first.",
+      "fuerte_buas": "Strategy-first"
+    },
+    {
+      "id": 52,
+      "nombre": "Tigr",
+      "sector": "cerveza_vermut",
+      "tipo": "Bebida vegetal premium",
+      "ubicacion": "Madrid",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "No confirmado",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Bebida vegetal premium de chufa. En aceleradora Madrid Food Innovation Hub.",
+      "problema_real": "Nombre corto y potente que pide universo visual. Chufa = historia valenciana. En aceleradora = tienen funding. Necesitan marca que justifique el premium.",
+      "servicio_buas": [
+        "branding",
+        "packaging",
+        "web_ecommerce"
+      ],
+      "entrada": "Tigr es un nombre que pide un packaging a la altura. Horchata premium es un posicionamiento que necesita diseño premium. ¿Lo tenéis resuelto?",
+      "prioridad": "B",
+      "local": false,
+      "comentario": "Startup en aceleradora con nombre potente. Necesitan branding completo + packaging. Acceso directo: founders hablan con creativo, no con layers de agencia.",
+      "fuerte_buas": "Acceso directo al creativo"
+    },
+    {
+      "id": 53,
+      "nombre": "Bodegas La Purísima",
+      "sector": "bodegas_aove",
+      "tipo": "Cooperativa DOP Yecla",
+      "ubicacion": "Yecla (Murcia)",
+      "web": "bodegaslapurisima.com",
+      "contacto": {
+        "email": "info@bodegaslapurisima.com",
+        "telefono": "+34 968 751 257",
+        "fundador": "N/A — cooperativa",
+        "linkedin_fundador": "BUSCAR: director Bodegas La Purísima",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Cooperativa vinícola DOP Yecla. Recientemente en Ruta del Vino de Yecla.",
+      "problema_real": "Cooperativa = inversión en marca tradicionalmente baja. Ahora en Ruta del Vino = motivación nueva para enoturismo, señalética, web de reservas.",
+      "servicio_buas": [
+        "web_enoturismo",
+        "branding",
+        "señaletica"
+      ],
+      "entrada": "Estáis en la Ruta del Vino de Yecla. ¿El enoturismo está reflejado en vuestra web y señalética o el visitante no sabe cómo llegar?",
+      "prioridad": "B",
+      "local": true,
+      "comentario": "Yecla = LOCAL. Cooperativa en Ruta del Vino. Necesitan web enoturismo + señalética. Coste Murcia competitivo para una cooperativa con presupuestos ajustados.",
+      "fuerte_buas": "Coste Murcia"
+    },
+    {
+      "id": 54,
+      "nombre": "Vega Harnina",
+      "sector": "bodegas_aove",
+      "tipo": "AOVE gourmet con storytelling",
+      "ubicacion": "Almendralejo (Badajoz)",
+      "web": "VERIFICAR",
+      "contacto": {
+        "email": "VERIFICAR",
+        "telefono": null,
+        "fundador": "No confirmado (vía Bodegas Orán)",
+        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "AOVE gourmet con storytelling basado en folklore extremeño. Ganó Selección Anuaria 2025 mejor diseño de packaging.",
+      "problema_real": "Ya ganaron premio de diseño de packaging = valoran diseño. Pero la marca general (web, digital) puede no estar al nivel del packaging premiado.",
+      "servicio_buas": [
+        "web",
+        "branding",
+        "campañas"
+      ],
+      "entrada": "Ganasteis mejor diseño de packaging en Anuaria. ¿La web y la presencia digital están al mismo nivel o el packaging brilla solo?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "Ya ganaron Anuaria de packaging = valoran diseño. Necesitan web y comunicación a la altura. 6 Awwwards como credencial para la parte digital.",
+      "fuerte_buas": "6 Awwwards"
+    },
+    {
+      "id": 55,
+      "nombre": "Modesta Cassinello",
+      "sector": "cosmetica",
+      "tipo": "Dermocosmética premium",
+      "ubicacion": "España",
+      "web": "modestacassinello.com",
+      "contacto": {
+        "email": "VERIFICAR en web",
+        "telefono": null,
+        "fundador": "Dr. Modesta (farmacéutica)",
+        "linkedin_fundador": "BUSCAR: Modesta Cassinello",
+        "instagram": "VERIFICAR"
+      },
+      "que_hacen": "Haircare y bodycare dermocosmético. Inspiración mediterránea. En El Corte Inglés y farmacias.",
+      "problema_real": "En El Corte Inglés = retail grande. Necesita PLV profesional, campañas de canal, web optimizada para ecommerce. Expandiendo canales.",
+      "servicio_buas": [
+        "PLV_expositores",
+        "web_ecommerce",
+        "campañas"
+      ],
+      "entrada": "Estáis en El Corte Inglés y farmacias. ¿Tenéis PLV profesional para cada canal o el producto compite solo en el estante?",
+      "prioridad": "B+",
+      "local": false,
+      "comentario": "En El Corte Inglés y farmacias = necesitan PLV profesional para ambos canales. BUAS produce PLV real: expositores, displays, material de punto de venta. Producción completa.",
+      "fuerte_buas": "Producción real"
+    }
+  ]
+}
