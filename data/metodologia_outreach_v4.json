@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "version": "4.0",
+    "fecha": "2026-11-30",
+    "principio": "No enseñes lo que sabes hacer. Enseña lo que están perdiendo.",
+    "anti_principio": "Nunca regalar trabajo. Nunca hacer mockups gratuitos. Nunca enviar PDFs de 20 páginas. El tiempo es el recurso más escaso.",
+    "posicionamiento": "Entras como alguien que entiende su negocio, no como alguien que busca trabajo."
+  },
+  "problemas_reales_por_sector": {
+    "destilerias_craft": {
+      "problemas": [
+        {
+          "problema": "Gama creciente sin sistema visual coherente",
+          "sintoma": "Cada producto (gin, whisky, vermut) parece de una marca diferente",
+          "coste_real": "El retailer no puede exponer como gama. El consumidor no reconoce la marca entre productos.",
+          "servicio_buas": "packaging_sistema",
+          "mensaje_entrada": "He visto que tenéis 5 referencias pero cada una parece de una marca diferente. Eso os está costando espacio en lineal y reconocimiento de marca."
+        },
+        {
+          "problema": "Web que no refleja la calidad del producto",
+          "sintoma": "Producto premium, web de plantilla o abandonada",
+          "coste_real": "Pérdida de ventas directas, visitas a destilería sin sistema de reserva, imagen que no convence al importador.",
+          "servicio_buas": "web_ecommerce",
+          "mensaje_entrada": "Vuestro [producto] gana premios pero vuestra web no lo cuenta. Cada importador que la visita sale con dudas en vez de con un pedido."
+        },
+        {
+          "problema": "Premios ganados sin capitalizar",
+          "sintoma": "Medallas de oro en World Spirits pero la marca no comunica ese nivel",
+          "coste_real": "Oportunidad perdida de reposicionar y subir precio.",
+          "servicio_buas": "branding_refresh",
+          "mensaje_entrada": "Acabáis de ganar [premio]. Felicidades. ¿Vuestra marca está lista para el nivel de atención que eso trae?"
+        },
+        {
+          "problema": "Sin experiencia digital para visitas",
+          "sintoma": "Ofrecen visitas guiadas pero no hay sistema de reserva ni landing",
+          "coste_real": "Pierden el 80% de visitas que no llegan a contactar por formulario.",
+          "servicio_buas": "web_landing",
+          "mensaje_entrada": "Vi que hacéis visitas guiadas a la destilería. ¿Cuántas reservas perdéis al mes por no tener un sistema de reserva online directo?"
+        }
+      ]
+    },
+    "salsas_condimentos": {
+      "problemas": [
+        {
+          "problema": "No destacar en lineal frente a competencia",
+          "sintoma": "Producto bueno pero packaging que se pierde entre otros 50",
+          "coste_real": "El consumidor no llega a probar el producto. Primera compra = 100% visual.",
+          "servicio_buas": "packaging",
+          "mensaje_entrada": "He probado vuestra [producto] y está brutal. Pero en un lineal con 50 salsas, ¿cuántas primeras compras perdéis porque la etiqueta no grita lo que sois?"
+        },
+        {
+          "problema": "Crecer en SKUs sin sistema visual",
+          "sintoma": "De 3 a 8 productos, cada uno diseñado por separado",
+          "coste_real": "Sin familia visual, cada lanzamiento empieza de cero. No hay marca, hay productos sueltos.",
+          "servicio_buas": "packaging_sistema",
+          "mensaje_entrada": "Estáis creciendo rápido (vi los nuevos sabores). ¿Tenéis un sistema de packaging que escale con vosotros o cada lanzamiento es empezar de cero?"
+        },
+        {
+          "problema": "Ferias con stand amateur",
+          "sintoma": "Van a Salón Gourmets/Alimentaria pero el stand no refleja la marca",
+          "coste_real": "Pierden contactos con distribuidores que juzgan por imagen.",
+          "servicio_buas": "comunicacion_eventos",
+          "mensaje_entrada": "Vi que vais a [feria]. ¿Vuestro stand va a competir visualmente con las marcas grandes o vais a parecer uno más?"
+        },
+        {
+          "problema": "Web sin conversión",
+          "sintoma": "Tienen web pero no vende. Sin ecommerce o ecommerce pobre.",
+          "coste_real": "El margen del canal directo es 3-5x mayor que distribuidor.",
+          "servicio_buas": "web_ecommerce",
+          "mensaje_entrada": "¿Cuánto facturáis en canal directo online? Si la respuesta es poco, el problema no es el producto."
+        }
+      ]
+    },
+    "bodegas_aove": {
+      "problemas": [
+        {
+          "problema": "Etiquetas de los 90 con vino de 2025",
+          "sintoma": "El vino está a nivel pero la etiqueta espanta al consumidor joven",
+          "coste_real": "El consumidor sub-40 descarta por imagen antes de probar.",
+          "servicio_buas": "packaging_etiquetas",
+          "mensaje_entrada": "Vuestro [vino] tiene 93 puntos Parker. Pero la etiqueta dice 1995. ¿Cuántos consumidores de 30-40 años nunca llegan a probarlo?"
+        },
+        {
+          "problema": "DOP renovada, bodegas sin adaptar",
+          "sintoma": "El Consejo Regulador cambió imagen, las bodegas individuales no",
+          "coste_real": "Contradicción visual: el sello es moderno pero la etiqueta no. Pérdida de coherencia de denominación.",
+          "servicio_buas": "packaging_adaptacion",
+          "mensaje_entrada": "La DOP acaba de renovar imagen. ¿Ya tenéis vuestras etiquetas adaptadas al nuevo sello y estándares?"
+        },
+        {
+          "problema": "Enoturismo sin presencia digital",
+          "sintoma": "Bodega bonita, visitas posibles, pero no hay web ni sistema de reservas",
+          "coste_real": "El enoturismo es margen puro y fidelización. Sin web es invisible.",
+          "servicio_buas": "web_enoturismo",
+          "mensaje_entrada": "Vuestra bodega es espectacular. Pero si busco 'visitar bodega [zona]' no aparecéis. ¿Cuántas visitas se van a la competencia?"
+        },
+        {
+          "problema": "Premios de packaging ganados, web que no los refleja",
+          "sintoma": "Oro en EVOOLEUM pero web de plantilla Wordpress",
+          "coste_real": "El packaging dice premium pero la web dice amateur. Disonancia que mata ventas B2B.",
+          "servicio_buas": "web_premium",
+          "mensaje_entrada": "Vuestro packaging ganó oro en [premio]. ¿El importador que busca vuestra marca online encuentra algo a la altura?"
+        }
+      ]
+    },
+    "cosmetica_perfumeria": {
+      "problemas": [
+        {
+          "problema": "Packaging que no transmite la experiencia sensorial",
+          "sintoma": "Producto premium pero envase que parece mass market",
+          "coste_real": "En cosmética/perfumería, el envase ES la primera experiencia. Si falla, no hay segunda.",
+          "servicio_buas": "packaging_premium",
+          "mensaje_entrada": "Vuestras fragancias tienen una historia increíble. Pero cuando alguien coge el frasco, ¿siente esa historia?"
+        },
+        {
+          "problema": "Crecer a retail sin PLV profesional",
+          "sintoma": "Entran en tiendas pero sin expositor, el producto se pierde",
+          "coste_real": "Sin PLV propio, dependes de que la tienda te coloque bien. Nunca lo hacen.",
+          "servicio_buas": "PLV_expositores",
+          "mensaje_entrada": "He visto vuestro producto en [tienda]. Estaba en un estante entre otros 20. ¿Tenéis expositor propio o dependéis de que la tienda os coloque?"
+        },
+        {
+          "problema": "Línea de producto creciente sin coherencia",
+          "sintoma": "Cada SKU con packaging diferente, no parece la misma marca",
+          "coste_real": "El consumidor no reconoce la marca entre productos. No genera fidelidad de marca, solo de producto individual.",
+          "servicio_buas": "branding_sistema",
+          "mensaje_entrada": "Tenéis [X] productos pero si quito el logo de cada uno, ¿se reconoce que son de la misma marca?"
+        }
+      ]
+    },
+    "hosteleria_restaurantes": {
+      "problemas": [
+        {
+          "problema": "Apertura sin identidad completa",
+          "sintoma": "Abriendo restaurante nuevo pero sin marca, web, carta diseñada, señalética",
+          "coste_real": "El día de apertura define la percepción. Si la marca no está lista, la primera impresión es la última.",
+          "servicio_buas": "branding_completo",
+          "mensaje_entrada": "Sé que abrís en [fecha/temporada]. ¿Tenéis ya marca, carta, web y señalética listos? Porque la obra termina antes de lo que parece."
+        },
+        {
+          "problema": "Estrella Michelin nueva sin marca a la altura",
+          "sintoma": "El reconocimiento llegó pero la marca es la misma de antes",
+          "coste_real": "Con la estrella viene prensa nacional, turismo gastronómico. Si la web y la marca no están listas, se pierde la ola.",
+          "servicio_buas": "branding_web_premium",
+          "mensaje_entrada": "Enhorabuena por la estrella. Ahora vais a recibir 10x la atención. ¿Vuestra web y marca están preparadas para ese volumen?"
+        },
+        {
+          "problema": "Múltiples conceptos sin arquitectura de marca",
+          "sintoma": "2-3 restaurantes del mismo grupo que compiten entre sí visualmente",
+          "coste_real": "Confusión de marca. Ninguno se beneficia del éxito del otro.",
+          "servicio_buas": "estrategia_arquitectura",
+          "mensaje_entrada": "Tenéis [X] conceptos. ¿Se benefician mutuamente o cada uno vive aislado? Porque ahora mismo no queda claro que sean del mismo grupo."
+        }
+      ]
+    },
+    "cerveza_vermut": {
+      "problemas": [
+        {
+          "problema": "Packaging que no diferencia en 400+ cervecerías",
+          "sintoma": "Producto bueno pero lata/botella que se confunde con otras 50",
+          "coste_real": "En craft beer, la compra es visual. El consumidor no pide por nombre, señala la lata que le llama.",
+          "servicio_buas": "packaging",
+          "mensaje_entrada": "España tiene 400+ cervecerías craft. ¿Qué hace que alguien señale vuestra lata y no la de al lado?"
+        },
+        {
+          "problema": "Ediciones limitadas sin diseño propio",
+          "sintoma": "Sacan seasonal/collab pero con diseño rápido y barato",
+          "coste_real": "Las ediciones limitadas son marketing que genera contenido y buzz. Si el diseño es pobre, pierdes el impacto.",
+          "servicio_buas": "packaging_ediciones",
+          "mensaje_entrada": "He visto que sacáis ediciones estacionales. ¿Cada una genera el buzz que debería o pasan desapercibidas?"
+        }
+      ]
+    }
+  },
+  "estrategia_entrada_por_perfil": {
+    "fundador_micro": {
+      "descripcion": "Fundador/dueño de empresa <10 personas",
+      "canal_primario": "Instagram DM o email directo",
+      "canal_secundario": "LinkedIn",
+      "tono": "Directo, personal, entre iguales. Fundador a fundador.",
+      "formato": "3-4 líneas máximo. Un problema específico detectado. Una pregunta que les haga pensar.",
+      "ejemplo": "Ey [nombre], he visto vuestra gama de [producto]. Tenéis [X] referencias pero cada una parece de una marca diferente. ¿Es intencional o es algo que os gustaría resolver? Alberto, BUAS.",
+      "NO_hacer": ["Adjuntar portfolio PDF", "Hablar de premios propios en el primer contacto", "Pedir reunión en el primer mensaje", "Mandar email genérico"]
+    },
+    "fundador_crecimiento": {
+      "descripcion": "Fundador de empresa 10-50 personas, en fase de expansión",
+      "canal_primario": "Email directo al fundador",
+      "canal_secundario": "LinkedIn + contenido de valor en feed",
+      "tono": "Profesional pero cercano. Referencia a su crecimiento/logros.",
+      "formato": "Email corto (5-6 líneas). Un dato concreto sobre su empresa. El problema que eso genera. Una pregunta.",
+      "ejemplo": "Hola [nombre], vi que exportáis a 20 países y acabáis de ganar [premio]. Enhorabuena. Una pregunta: cuando un importador japonés busca vuestra marca, ¿la web que encuentra está a la altura de ese whisky? Alberto, BUAS.",
+      "NO_hacer": ["Escribir al departamento de marketing", "Usar jerga de agencia", "Proponer alcance de proyecto sin conocerles"]
+    },
+    "consejo_regulador_DO": {
+      "descripcion": "Director/gerente de Denominación de Origen",
+      "canal_primario": "Email formal + llamada de seguimiento",
+      "canal_secundario": "Presencia en eventos del sector vinícola",
+      "tono": "Profesional, con conocimiento del sector. Referencia a la renovación reciente.",
+      "formato": "Email más estructurado (8-10 líneas). Contexto de la renovación. Propuesta clara de servicio de implementación para bodegas miembros.",
+      "ejemplo": "Estimado/a [nombre], he visto la renovación de imagen de la DOP [nombre]. El nuevo sello y manual son un gran paso. ¿Las bodegas miembros tienen ya un servicio de adaptación de etiquetas y materiales? Podemos ser ese puente. Alberto Beas, BUAS.",
+      "NO_hacer": ["Ir informal", "Criticar el diseño que ya hicieron", "Proponer sustituir a quien hizo la renovación"]
+    },
+    "chef_restaurador": {
+      "descripcion": "Chef/propietario de restaurante conceptual",
+      "canal_primario": "Ir a comer. Después email/DM.",
+      "canal_secundario": "Instagram (están muy activos)",
+      "tono": "Experiencial. Referencia a haber estado allí.",
+      "formato": "Post-visita: 3-4 líneas. Lo que experimentaste vs lo que la marca comunica online.",
+      "ejemplo": "Estuve cenando en [restaurante] el [día]. La experiencia es brutal pero vuestra web no la transmite ni al 10%. Si alguien duda entre vosotros y otro, la web decide. Alberto, BUAS.",
+      "NO_hacer": ["Contactar sin haber ido", "Proponer rediseño sin conocer el concepto", "Ir con portfolio físico a la primera"]
+    }
+  },
+  "canales_NO_gratis": {
+    "principio": "El primer contacto muestra que ENTIENDES su problema. No que trabajas gratis.",
+    "instagram_dm": {
+      "que_hacer": "Mensaje corto identificando un problema real y específico de SU marca",
+      "que_NO_hacer": "Enviar mockup, rediseño, spec work, o cualquier trabajo creativo gratuito"
+    },
+    "email": {
+      "que_hacer": "Un dato concreto sobre su negocio + el problema que implica + pregunta",
+      "que_NO_hacer": "Adjuntar PDF de servicios, portfolio genérico, o propuesta no solicitada"
+    },
+    "linkedin": {
+      "que_hacer": "Conectar + nota breve. Después, contenido propio que demuestre expertise",
+      "que_NO_hacer": "InMail largo, mensaje copiado, pitch de servicios"
+    },
+    "evento_presencial": {
+      "que_hacer": "Conversación genuina. Detectar problemas en persona. Follow-up después.",
+      "que_NO_hacer": "Repartir tarjetas a ciegas. Hacer pitch no solicitado."
+    },
+    "contenido_propio": {
+      "que_hacer": "Publicar en RRSS análisis de tendencias, casos de estudio propios, opiniones sobre diseño en el sector",
+      "que_NO_hacer": "Publicar rediseños no solicitados de marcas reales (spec work)"
+    }
+  },
+  "calendario_eventos_2027": [
+    {"evento": "Barcelona Wine Week", "fecha": "Febrero 2027", "sector": "bodegas_aove", "accion": "Contactar prospects del sector vino ANTES del evento. Ir con citas cerradas, no a pescar."},
+    {"evento": "Alimentaria", "fecha": "Marzo 2027", "sector": "salsas_condimentos", "accion": "Identificar expositores que encajen. Contactar antes. Visitar stand y hacer follow-up personalizado."},
+    {"evento": "Salón de Gourmets", "fecha": "Abril 2027", "sector": "food_general", "accion": "El evento clave para food premium. Contactar prospects antes, visitar stands específicos."},
+    {"evento": "FENAVIN", "fecha": "Mayo 2027", "sector": "bodegas_aove", "accion": "Feria de vino. Foco en bodegas pequeñas de Murcia/Levante."},
+    {"evento": "Hispack", "fecha": "2027", "sector": "packaging", "accion": "Feria de packaging. Ver tendencias y hacer networking con marcas que buscan proveedor."}
+  ],
+  "secuencia_contacto": {
+    "semana_1": "Investigar a fondo la empresa. Web, RRSS, productos, noticias recientes, problemas detectables.",
+    "semana_2": "Primer contacto: mensaje corto identificando problema + pregunta. Canal según perfil.",
+    "semana_3": "Si no hay respuesta: segundo toque por otro canal. Referencia a algo nuevo (noticia, lanzamiento, feria).",
+    "semana_4": "Si no hay respuesta: parar. Poner en lista de contenido (seguir en RRSS, interactuar orgánicamente).",
+    "regla": "Máximo 2 intentos de contacto directo. Si no responden, pasan a nurturing por contenido. Nunca insistir."
+  }
+}
