@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "version": "3.0",
+    "fecha": "2026-11-30",
+    "nota": "Servicios extraídos directamente de buas.es - verificados con screenshot del usuario"
+  },
+  "servicios": {
+    "01_estrategia": {
+      "nombre": "Estrategia y Valor de Marca",
+      "claim": "Si lo que buscas es un presupuesto para un logo, una web y redes sociales, puede que antes te convenga parar y planificar lo que de verdad necesitas.",
+      "subservicios": [
+        "Auditoría de marca",
+        "Estrategia de negocio",
+        "Propuesta de valor",
+        "Arquitectura de marca",
+        "Personalidad y territorios",
+        "Comunicación y digital",
+        "Workshops estratégicos",
+        "Hoja de ruta"
+      ],
+      "ticket_estimado": "2.000-6.000€",
+      "caso_referencia": "Consultoría integrada en todos los proyectos de branding"
+    },
+    "02_branding": {
+      "nombre": "Branding e Identidad",
+      "claim": "Una marca no es solo lo que se ve, es cómo se comporta, cómo suena y cómo se percibe. Un logo o un eslogan por separado son ingredientes sin sabor, lo que cuenta es el plato entero.",
+      "subservicios": [
+        "Naming",
+        "Voz y tono",
+        "Eslogan y mensajes clave",
+        "Manifiesto",
+        "Logotipo e identificadores",
+        "Código gráfico y visual",
+        "Restyling",
+        "Manual de identidad"
+      ],
+      "ticket_estimado": "3.000-12.000€",
+      "caso_referencia": "Jumo (Cítricos Cox) — naming + sistema modular 16 variedades; No Quiero — branding fotógrafo; Visit Guernica — Awwwards"
+    },
+    "03_web_digital": {
+      "nombre": "Web & Digital (Websites & Producto Digital)",
+      "claim": "No todas las webs sirven para lo mismo, no es igual una que tiene que aparecer en Google que otra que tiene que generar expectación. Primero decidimos para qué es y después la hacemos.",
+      "subservicios": [
+        "Web corporativa",
+        "Landing y one page",
+        "Tienda online",
+        "Mantenimiento web",
+        "Aplicaciones web y móviles",
+        "Automatización e IA",
+        "UX y UI",
+        "Desarrollo a medida"
+      ],
+      "ticket_estimado": "3.000-15.000€",
+      "caso_referencia": "Sfera Legal — Awwwards Honorable Mention 2024; Chavo Chido — tienda online (12K+ Behance); Divina Palabra — web corporativa"
+    },
+    "04_packaging": {
+      "nombre": "Packaging (Dirección Real y Packaging)",
+      "claim": "El envase es lo único de tu marca que el cliente tiene en la mano. Lo diseñamos y lo producimos, de una edición corta a una tirada industrial, con la impresión y el acabado que pida cada producto.",
+      "subservicios": [
+        "Envases y botellas",
+        "Cajas y etiquetas",
+        "Ediciones especiales",
+        "Expositores y PLV",
+        "Sistemas de impresión",
+        "Acabados especiales",
+        "Pruebas y maquetas",
+        "Grandes y pequeñas tiradas"
+      ],
+      "ticket_estimado": "2.000-10.000€",
+      "diferencial": "BUAS diseña Y produce — de edición corta a tirada industrial. No solo diseño, también impresión y acabado.",
+      "caso_referencia": "Jumo (Cítricos Cox) — packaging modular 16+ variedades; Chi-Chi — packaging; Enlínea — packaging Murcia"
+    },
+    "05_comunicacion": {
+      "nombre": "Comunicación (Campañas y Activaciones de Marca)",
+      "claim": "Una marca bien hecha que nadie ve es un secreto muy caro. Hacemos campañas y contenido para que tu público conecte y consigas tus objetivos.",
+      "subservicios": [
+        "Campañas creativas",
+        "Exterior y gran formato",
+        "Acciones especiales",
+        "Eventos y activaciones",
+        "Gestión de redes",
+        "Creación de contenidos",
+        "Producción audiovisual y foto",
+        "Motion graphics y video con IA"
+      ],
+      "ticket_estimado": "2.000-12.000€",
+      "caso_referencia": "Brut! Festival (BLANC!) — branding evento cultural; Ajuntament d'Elx — campaña institucional"
+    }
+  },
+  "portfolio_verificado": {
+    "awwwards": {
+      "total": 6,
+      "detalle": [
+        {"proyecto": "Sfera Legal", "tipo": "Honorable Mention", "año": 2024, "collab": "achos! Barcelona"},
+        {"proyecto": "Ewe Nation", "tipo": "Honorable Mention", "año": 2024},
+        {"proyecto": "Visit Guernica", "tipo": "Honorable Mention", "año": 2023}
+      ]
+    },
+    "proyectos_confirmados": [
+      {"nombre": "Jumo", "cliente": "Cítricos Cox", "año": 2019, "servicios": ["naming", "packaging"], "sector": "Alimentación/Bebidas"},
+      {"nombre": "Sfera Legal", "cliente": "Sfera Legal", "año": 2024, "servicios": ["web", "branding"], "sector": "Servicios Profesionales"},
+      {"nombre": "No Quiero", "cliente": "Fotógrafo bodas", "año": 2023, "servicios": ["branding", "web"], "sector": "Servicios Profesionales"},
+      {"nombre": "Brut! Festival", "cliente": "BLANC!", "año": 2024, "servicios": ["branding", "comunicación"], "sector": "Cultura/Eventos"},
+      {"nombre": "Visit Guernica", "cliente": "Turismo Guernica", "año": 2023, "servicios": ["branding", "web"], "sector": "Turismo"},
+      {"nombre": "Chi-Chi", "cliente": "Chi-Chi", "servicios": ["packaging", "branding"], "sector": "Alimentación"},
+      {"nombre": "Enlínea", "cliente": "Enlínea", "servicios": ["packaging"], "sector": "Alimentación"},
+      {"nombre": "Chavo Chido", "cliente": "Chavo Chido", "servicios": ["web", "branding"], "sector": "Retail/Ecommerce"},
+      {"nombre": "Divina Palabra", "cliente": "Divina Palabra", "servicios": ["web"], "sector": "Servicios"},
+      {"nombre": "Caramelos Cerdán", "cliente": "Caramelos Cerdán", "servicios": ["branding", "packaging"], "sector": "Alimentación"},
+      {"nombre": "Ajuntament d'Elx", "cliente": "Ayto. Elche", "año": 2022, "servicios": ["comunicación", "web"], "sector": "Institucional"},
+      {"nombre": "Ewe Nation", "cliente": "Ewe Nation", "año": 2024, "servicios": ["web", "branding"], "sector": "Moda/Lifestyle"},
+      {"nombre": "Carmen Milá", "cliente": "Carmen Milá", "servicios": ["naming"], "sector": "Personal Branding"},
+      {"nombre": "Never Surrender Foundation", "servicios": ["branding"], "sector": "Fundaciones"},
+      {"nombre": "Noveno B", "servicios": ["branding"], "sector": "Desconocido"},
+      {"nombre": "Tauya", "servicios": ["branding"], "sector": "Desconocido"},
+      {"nombre": "Alkamatic", "servicios": ["branding"], "sector": "Desconocido"},
+      {"nombre": "Jamona", "servicios": ["branding"], "sector": "Alimentación"}
+    ]
+  },
+  "diferencial_BUAS": {
+    "1_diseño_y_produccion": "No solo diseñan packaging — lo producen. De edición corta a tirada industrial.",
+    "2_awwwards": "6 reconocimientos Awwwards. Muy pocos estudios en España del tamaño de BUAS tienen esto.",
+    "3_estrategia_primero": "No empiezan por el diseño — empiezan por la estrategia. Workshops, auditoría, arquitectura de marca.",
+    "4_estudio_boutique": "Equipo pequeño = trato directo con el director de arte y el developer. Sin capas de account managers.",
+    "5_murcia": "Costes competitivos vs. Madrid/Barcelona, pero calidad Awwwards. Conocimiento profundo del tejido empresarial del Levante.",
+    "6_integral": "Desde naming hasta producción de packaging, pasando por web y campañas. Un solo estudio, una sola voz de marca.",
+    "7_tech_forward": "Automatización e IA, motion graphics con IA, apps — no es un estudio clásico, integra tecnología."
+  },
+  "sectores_objetivo": [
+    {
+      "nombre": "Alimentación y Bebidas",
+      "por_que": "Portfolio demostrado (Jumo, Chi-Chi, Caramelos Cerdán). Packaging design+producción = ventaja real.",
+      "servicios_clave": ["packaging", "branding", "web_ecommerce"],
+      "tipo_empresa": "Productores artesanales, marcas emergentes F&B, conserveras, zumos, snacks, bebidas"
+    },
+    {
+      "nombre": "Vino y Spirits",
+      "por_que": "Etiquetas = packaging premium. Ediciones especiales. Enoturismo web. Sector en renovación constante.",
+      "servicios_clave": ["packaging_etiquetas", "branding", "web_enoturismo", "ediciones_especiales"],
+      "tipo_empresa": "Bodegas DOP, destilerías craft, nuevas marcas de vino/vermut"
+    },
+    {
+      "nombre": "Cosmética y Bienestar",
+      "por_que": "Packaging + producción es crítico. Branding premium. Ecommerce DTC. Sector en crecimiento.",
+      "servicios_clave": ["packaging", "branding", "web_ecommerce", "campañas"],
+      "tipo_empresa": "Marcas naturales/orgánicas, nuevas líneas, spas, clínicas con marca propia"
+    },
+    {
+      "nombre": "Hostelería y Gastronomía",
+      "por_que": "Nuevos conceptos necesitan branding completo + web + campañas apertura. Levante en expansión.",
+      "servicios_clave": ["branding", "web", "comunicacion", "eventos"],
+      "tipo_empresa": "Nuevos restaurantes, grupos gastronómicos, hoteles boutique, conceptos gastro"
+    },
+    {
+      "nombre": "Startups y Nuevas Marcas",
+      "por_que": "Necesitan TODO desde cero: estrategia, naming, branding, web, packaging. Proyecto integral.",
+      "servicios_clave": ["estrategia", "branding", "web", "packaging"],
+      "tipo_empresa": "Startups pre-seed/seed, lanzamientos de nuevas marcas, spin-offs"
+    },
+    {
+      "nombre": "Servicios Profesionales y Cultura",
+      "por_que": "Web premium (Sfera Legal = Awwwards). Festivales y eventos culturales (Brut!). Turismo (Visit Guernica).",
+      "servicios_clave": ["web", "branding", "comunicacion"],
+      "tipo_empresa": "Despachos, consultoras, festivales, turismo, fundaciones, instituciones"
+    }
+  ]
+}
