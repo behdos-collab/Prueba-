@@ -64,19 +64,19 @@
     },
     {
       "id": 3,
-      "nombre": "Destilería de Madrid",
+      "nombre": "Destilería de Madrid (Santamanía)",
       "sector": "destilerias",
       "tipo": "Destilería urbana",
-      "ubicacion": "Madrid",
-      "web": "destileria.madrid",
+      "ubicacion": "Las Rozas (Madrid)",
+      "web": "destileriamadrid.com",
       "contacto": {
         "email": "VERIFICAR en web",
         "telefono": null,
-        "fundador": "No confirmado",
-        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "fundador": "Javier Domínguez (CEO y Master Distiller), Ramón Morillo, Víctor Fraile",
+        "linkedin_fundador": "BUSCAR: Javier Domínguez Destilería de Madrid",
         "instagram": "VERIFICAR"
       },
-      "que_hacen": "Gama amplia: gin, vodka, rum, whisky, licores, RTDs artesanales.",
+      "que_hacen": "DUPLICADO de id:9 Santamanía (misma empresa: Unique Spirits S.L.). Gama amplia: gin, vodka, rum, whisky, licores, RTDs artesanales.",
       "problema_real": "RTDs son segmento nuevo que necesita packaging propio y posicionamiento diferente al resto de la gama. ¿Cada lanzamiento nuevo es consistente con la marca madre?",
       "servicio_buas": [
         "packaging_sistema",
@@ -226,16 +226,16 @@
       "nombre": "Santamanía",
       "sector": "destilerias",
       "tipo": "Destilería urbana",
-      "ubicacion": "Las Rozas (Madrid)",
+      "ubicacion": "Las Rozas (Madrid) — Polígono Industrial Európolis, 1.000+ m²",
       "web": "destileriamadrid.com",
       "contacto": {
         "email": "VERIFICAR en web",
         "telefono": null,
-        "fundador": "Javier Domínguez, Ramón Morillo, Víctor Fraile",
-        "linkedin_fundador": "BUSCAR: Javier Domínguez Santamanía",
+        "fundador": "Javier Domínguez (CEO y Master Distiller), Ramón Morillo, Víctor Fraile (empresa: Unique Spirits S.L.)",
+        "linkedin_fundador": "BUSCAR: Javier Domínguez Santamanía / Unique Spirits",
         "instagram": "VERIFICAR"
       },
-      "que_hacen": "Gin, vodka, whisky Mentidero, tónica propia. Inversión 2M€ en nueva destilería. Espacio 'Destilería Abierta' para eventos.",
+      "que_hacen": "Gin, vodka, whisky Mentidero, tónica propia, primer single malt de Madrid. Inversión 2M€ en nueva destilería. Espacio 'Destilería Abierta' para eventos. NOTA: id:3 y id:9 son la misma empresa (Santamanía = Destilería de Madrid).",
       "problema_real": "Gama amplia (gin, vodka, whisky, tónica) = riesgo de inconsistencia visual. Espacio de eventos necesita diseño experiencial. 2M€ invertidos pero ¿la marca está a la altura?",
       "servicio_buas": [
         "branding_sistema",
@@ -311,11 +311,11 @@
       "contacto": {
         "email": "VERIFICAR en web",
         "telefono": null,
-        "fundador": "No confirmado (dos emprendedores)",
-        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "fundador": "Sergio Vallejo y Carlos Polo",
+        "linkedin_fundador": "BUSCAR: Sergio Vallejo Salsa Bastarda / Carlos Polo Salsa Bastarda",
         "instagram": "VERIFICAR"
       },
-      "que_hacen": "Salsa picante rescatando recetas de balleneros vascos. Fundada por dos emprendedores.",
+      "que_hacen": "Salsa picante rescatando recetas de balleneros vascos. Exportan a UK vía Brindisa.",
       "problema_real": "Historia brutal (balleneros vascos) pero ¿la marca la cuenta? Una historia así merece un packaging y una web que la pongan en valor, no que la dejen en la contraetiqueta.",
       "servicio_buas": [
         "branding",
@@ -337,12 +337,12 @@
       "web": "lachipotlera.es",
       "contacto": {
         "email": "VERIFICAR en web",
-        "telefono": null,
-        "fundador": "No confirmado",
-        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "telefono": "+34 619 853 302",
+        "fundador": "Luis García y Beatriz Alonso",
+        "linkedin_fundador": "BUSCAR: Luis García La Chipotlera",
         "instagram": "VERIFICAR"
       },
-      "que_hacen": "6 salsas y sales picantes artesanales con productos españoles y ecológicos de su huerta. Publicados en Neo2.",
+      "que_hacen": "6 salsas y sales picantes artesanales ecológicas de su finca La Retamilla (Segovia). Mayor jardín de chiles ecológicos de Europa. Publicados en Neo2.",
       "problema_real": "6 productos de huerta propia = historia real. Pero 6 SKUs sin sistema visual es oportunidad perdida en lineal.",
       "servicio_buas": [
         "packaging_sistema",
@@ -414,12 +414,12 @@
       "sector": "salsas_condimentos",
       "tipo": "Casa gastronómica curada",
       "ubicacion": "Alcorcón (Madrid)",
-      "web": "NO ENCONTRADA",
+      "web": "zalesrego.com",
       "contacto": {
-        "email": "VERIFICAR — empresa Miapuccia S.L.",
+        "email": "VERIFICAR en web — empresa Miapuccia S.L., C/ Valdemorillo 45A, Alcorcón",
         "telefono": null,
-        "fundador": "No confirmado",
-        "linkedin_fundador": "BUSCAR: Zales Rego Miapuccia",
+        "fundador": "No confirmado (empresa Miapuccia S.L.)",
+        "linkedin_fundador": "BUSCAR: Zales Rego / Miapuccia",
         "instagram": "VERIFICAR"
       },
       "que_hacen": "38+ referencias numeradas en ediciones limitadas (160 uds): salsas BBQ, adobo chipotle, mermelada de piparra, mantequilla de miel, cecina wagyu.",
@@ -950,8 +950,8 @@
       "web": "licocosmetics.com",
       "contacto": {
         "email": "VERIFICAR en web",
-        "telefono": null,
-        "fundador": "Estefanía Ferrer (ingeniera química)",
+        "telefono": "+34 622 619 254",
+        "fundador": "Estefanía Ferrer (ingeniera, ex-Airbus DS)",
         "linkedin_fundador": "BUSCAR: Estefanía Ferrer Lico Cosmetics",
         "instagram": "VERIFICAR"
       },
@@ -978,8 +978,8 @@
       "contacto": {
         "email": "VERIFICAR en web",
         "telefono": null,
-        "fundador": "Alain Valiente (creador)",
-        "linkedin_fundador": "BUSCAR: Alain Valiente Eleven Obi",
+        "fundador": "Alain Valiente (creador), Arrate Gomez (CEO), Sergio Alonso (CMO)",
+        "linkedin_fundador": "BUSCAR: Arrate Gomez Eleven Obi / Alain Valiente Eleven Obi",
         "instagram": "VERIFICAR"
       },
       "que_hacen": "Skincare orgánico premium. Usada por la Reina Letizia. Cobertura en Hola, Grazia. The Dieline destacó su packaging.",
@@ -1000,13 +1000,13 @@
       "nombre": "Banbu",
       "sector": "cosmetica",
       "tipo": "Cosmética vegana zero waste",
-      "ubicacion": "León",
+      "ubicacion": "Cantabria",
       "web": "banbu.es",
       "contacto": {
         "email": "VERIFICAR en web",
         "telefono": null,
-        "fundador": "Rodrigo Folgueira y Verónica Diez",
-        "linkedin_fundador": "BUSCAR: Rodrigo Folgueira Banbu",
+        "fundador": "Verónica Díez y Rodrigo Folgueira",
+        "linkedin_fundador": "BUSCAR: Verónica Díez Banbu / Rodrigo Folgueira Banbu",
         "instagram": "VERIFICAR"
       },
       "que_hacen": "Cosmética 100% vegana, packaging minimalista reciclable. Fundada 2021. En crecimiento.",
@@ -1058,9 +1058,9 @@
       "web": "barahonda.com",
       "contacto": {
         "email": "VERIFICAR en web",
-        "telefono": null,
-        "fundador": "No confirmado",
-        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "telefono": "+34 968 753 604",
+        "fundador": "Chef Alejandro Ibáñez",
+        "linkedin_fundador": "BUSCAR: Alejandro Ibáñez chef Barahonda Yecla",
         "instagram": "VERIFICAR"
       },
       "que_hacen": "Restaurante en Yecla con nueva estrella Michelin. Gastronomía murciana de autor.",
@@ -1081,14 +1081,14 @@
       "id": 41,
       "nombre": "Sutil",
       "sector": "hosteleria",
-      "tipo": "Restaurante conceptual nuevo",
-      "ubicacion": "Valencia",
+      "tipo": "Bistró europeo-mediterráneo",
+      "ubicacion": "Valencia (C/ Cirilo Amorós 80)",
       "web": "VERIFICAR",
       "contacto": {
         "email": "VERIFICAR",
         "telefono": null,
-        "fundador": "Fundadores de Raro",
-        "linkedin_fundador": "BUSCAR: fundadores Raro Valencia",
+        "fundador": "Sergio Rozas, Ibai Bengoechea y Sara Folgado (chef: Chema Gómez)",
+        "linkedin_fundador": "BUSCAR: Sergio Rozas Sutil Valencia / Ibai Bengoechea",
         "instagram": "VERIFICAR"
       },
       "que_hacen": "Nuevo proyecto gastronómico de fundadores de Raro. Identidad independiente.",
@@ -1109,16 +1109,16 @@
       "nombre": "Mineral",
       "sector": "hosteleria",
       "tipo": "Fine dining",
-      "ubicacion": "Barcelona",
+      "ubicacion": "Eixample, Barcelona",
       "web": "NO ENCONTRADA",
       "contacto": {
         "email": "VERIFICAR",
         "telefono": null,
-        "fundador": "Chef Oliver Peña + sumiller Cristina Losada",
+        "fundador": "Chef Oliver Peña (ex-Enigma, ex-Teatro Kitchen Bar ★) + sumiller Cristina Losada",
         "linkedin_fundador": "BUSCAR: Oliver Peña chef Mineral Barcelona",
         "instagram": "VERIFICAR"
       },
-      "que_hacen": "Fine dining. Ex-equipo Albert Adrià. 'Mejor noticia gastronómica del año en Barcelona'.",
+      "que_hacen": "Fine dining abierto 2026 en el Eixample. Ex-equipo Albert Adrià. 'Mejor noticia gastronómica del año en Barcelona' (ara.cat).",
       "problema_real": "Restaurante nuevo de ex-Adrià. Con ese pedigree, la prensa ya está. Pero sin infraestructura de marca, la oportunidad mediática se desperdicia.",
       "servicio_buas": [
         "branding",
@@ -1136,13 +1136,13 @@
       "nombre": "Caja de Cerillas",
       "sector": "hosteleria",
       "tipo": "Gastrobar premiado",
-      "ubicacion": "Chamberí (Madrid)",
-      "web": "VERIFICAR",
+      "ubicacion": "Chamberí, Madrid (C/ Donoso Cortés 8)",
+      "web": "Sin web propia",
       "contacto": {
-        "email": "VERIFICAR",
+        "email": "VERIFICAR — no tiene web, contactar vía Instagram",
         "telefono": "630 132 414",
-        "fundador": "Chef Enrique Valentí (Hermanos Vinagre)",
-        "linkedin_fundador": "BUSCAR: Enrique Valentí chef",
+        "fundador": "Chef Enrique Valentí",
+        "linkedin_fundador": "BUSCAR: Enrique Valentí chef Caja de Cerillas",
         "instagram": "cajadecerillas_madrid"
       },
       "que_hacen": "Gastrobar. Mejor Restaurante Nuevo de España 2026 (Tapas Magazine).",
@@ -1194,8 +1194,8 @@
       "web": "althaia.beer",
       "contacto": {
         "email": "VERIFICAR en web",
-        "telefono": null,
-        "fundador": "Mayte Pardo (nacida en Murcia, 1983)",
+        "telefono": "+34 965 840 605",
+        "fundador": "Mayte Pardo y Jorge Sánchez",
         "linkedin_fundador": "BUSCAR: Mayte Pardo Althaia",
         "instagram": "VERIFICAR"
       },
@@ -1298,12 +1298,12 @@
       "sector": "cerveza_vermut",
       "tipo": "Vermut artesanal premiado",
       "ubicacion": "Torreperogil (Jaén)",
-      "web": "NO ENCONTRADA",
+      "web": "papatan.es",
       "contacto": {
-        "email": "VERIFICAR",
+        "email": "papatanvermut@gmail.com",
         "telefono": null,
-        "fundador": "Antonio Caballero (profesor reconvertido)",
-        "linkedin_fundador": "BUSCAR: Antonio Caballero Papatán",
+        "fundador": "Antonio Caballero (profesor de Economía reconvertido, homenaje a su abuelo paterno)",
+        "linkedin_fundador": "BUSCAR: Antonio Caballero Papatán Torreperogil",
         "instagram": "VERIFICAR"
       },
       "que_hacen": "Vermut artesanal. Ganó 'Mejor Vermut del Mundo' en Catavinum. Empresa fundada 2023.",
@@ -1329,11 +1329,11 @@
       "contacto": {
         "email": "VERIFICAR en web",
         "telefono": null,
-        "fundador": "No confirmado",
-        "linkedin_fundador": "BUSCAR en LinkedIn",
+        "fundador": "Martín Jaime (Bodegas Jaime, 5ª generación, desde 1846)",
+        "linkedin_fundador": "BUSCAR: Martín Jaime Bodegas Jaime Turmeon",
         "instagram": "VERIFICAR"
       },
-      "que_hacen": "Vermut con primera etiqueta en movimiento del mercado. Premio Tel Aviv. Nuevo: Turmeon Honey.",
+      "que_hacen": "Vermut con primera etiqueta en movimiento del mercado. Premio Tel Aviv. Nuevo: Turmeon Honey. De Bodegas Jaime (desde 1846).",
       "problema_real": "Ya valoran diseño (etiqueta en movimiento). Nuevos productos = nuevos packagings. ¿El concepto 'movimiento' escala a toda la gama?",
       "servicio_buas": [
         "packaging",
