@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Caso · BUAS®</title>
+  <meta name="description" content="Caso de estudio de BUAS®, estudio de branding, packaging y web en Murcia." />
+  <meta name="theme-color" content="#EEEAE2" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>(function(){var d=document.documentElement;d.classList.add('js');if(sessionStorage.getItem('buas:transition'))d.classList.add('is-entering');if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('reduced');})();</script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <div class="curtain" aria-hidden="true"><div class="curtain__panel"></div><div class="curtain__panel curtain__panel--2"></div><p class="curtain__label"></p></div>
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label"></span></div></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" data-nav>
+    <a href="/" class="nav__logo" aria-label="BUAS, volver al inicio" data-logo data-transition="BUAS<em>!</em>">
+      BUAS<span class="nav__bang"><i class="bang-stem"></i><i class="bang-dot"></i></span>
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="/#trabajos" class="link-roll" data-transition="Trabajos<em>.</em>"><span data-text="← Todos los trabajos">← Todos los trabajos</span></a>
+    </nav>
+    <div class="nav__right">
+      <a href="/#contacto" class="btn btn--sm btn--ink" data-magnetic data-transition="¿Hablamos<em>?</em>"><span class="btn__roll" data-text="Pedir propuesta">Pedir propuesta</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="case-page" data-case-page></main>
+
+  <footer class="footer">
+    <div class="footer__bottom mono">
+      <p>© <span data-year>2026</span> BUAS® · Est. 2016 · Murcia</p>
+      <a href="mailto:hola@buas.es" class="link-line">hola@buas.es</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/case.ts"></script>
+</body>
+</html>
