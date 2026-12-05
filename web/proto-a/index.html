@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BUAS · Prototipo A — Se busca</title>
+  <meta name="description" content="BUAS® — estudio de marca en Murcia. Estrategia, branding, packaging, web y campañas." />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="./fonts/tanker-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./hero/f001.webp" as="image" />
+  <script>(function(){var d=document.documentElement;d.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('reduced');})();</script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <!-- LOADER -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__top u"><span>Expediente Nº 2016/BUAS</span><span>Murcia · 37.98°N 1.13°W</span></div>
+    <p class="loader__count"><span data-count>000</span></p>
+    <div class="loader__bot u"><span data-loader-msg>Reuniendo pruebas…</span><span>Clasificado</span></div>
+    <i class="loader__bar" data-loader-bar></i>
+  </div>
+  <div class="shutter" aria-hidden="true"><i></i><i></i></div>
+
+  <!-- CURSOR -->
+  <div class="cur" aria-hidden="true">
+    <div class="cur__dot"></div>
+    <div class="cur__box"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><span class="cur__label"></span></div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" data-nav>
+    <i class="nav__progress" data-progress></i>
+    <a href="#top" class="nav__logo" aria-label="BUAS, inicio">BUAS<b>!</b></a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#servicios" data-scramble>Servicios</a><span>,</span>
+      <a href="#expedientes" data-scramble>Expedientes</a><span>,</span>
+      <a href="#equipo" data-scramble>Equipo</a><span>,</span>
+      <a href="#plan" data-scramble>El plan</a>
+    </nav>
+    <p class="nav__chapter" aria-hidden="true" data-chapter><b>01</b>/09 Inicio</p>
+    <div class="nav__right">
+      <p class="nav__status"><i class="live"></i>2 huecos · enero</p>
+      <a href="#contacto" class="tag tag--sm" data-preselect=""><span class="tag__no">Nº01</span><span class="tag__txt" data-scramble>Pedir propuesta</span><span class="tag__arr">→</span></a>
+      <button class="nav__burger" aria-expanded="false" aria-controls="menu" data-menu-btn><span data-scramble>Menú</span></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden data-menu>
+    <nav aria-label="Móvil">
+      <a href="#servicios" data-menu-link><small>01</small>Servicios</a>
+      <a href="#expedientes" data-menu-link><small>02</small>Expedientes</a>
+      <a href="#equipo" data-menu-link><small>03</small>Equipo</a>
+      <a href="#plan" data-menu-link><small>04</small>El plan</a>
+      <a href="#contacto" data-menu-link><small>05</small>Contacto</a>
+    </nav>
+    <p class="menu__foot u"><span>hola@buas.es</span><span>Murcia · L–V 9:30–18:00</span></p>
+  </div>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top" data-hero data-theme-section="dark" data-chapter-name="Inicio">
+      <div class="hero__pin">
+        <canvas class="hero__cv" data-hero-cv aria-hidden="true"></canvas>
+        <img class="hero__poster" src="./hero/f001.webp" alt="" aria-hidden="true" />
+        <div class="hero__shade"></div>
+
+        <!-- fase 1 -->
+        <div class="ph ph--1" data-ph1>
+          <div class="hero__meta u">
+            <span data-ph1-fade><b class="blue">Se busca</b> — Estudio de marca independiente</span>
+            <span class="hide-m" data-ph1-fade>37.98°N 1.13°W <sup>Murcia</sup></span>
+            <span data-ph1-fade>Murcia <b data-clock>--:--</b></span>
+          </div>
+          <h1 class="hero__h1" aria-label="Marcas que hacen ¡buas!">
+            <span class="ln"><span class="ln__in" data-ln>Marcas que</span></span>
+            <span class="ln"><span class="ln__in" data-ln>hacen <em>¡buas!</em></span></span>
+          </h1>
+          <div class="hero__bot">
+            <p class="hero__lead" data-ph1-fade>Estrategia, branding, packaging y webs para empresas que quieren <i class="gam">dejar de parecerse</i> a su competencia.</p>
+            <div class="hero__ctas" data-ph1-fade>
+              <a href="#contacto" class="tag tag--solid" data-preselect=""><span class="tag__no">Nº01</span><span class="tag__txt" data-scramble>Pedir propuesta</span><span class="tag__arr">→</span></a>
+              <a href="#expedientes" class="tag"><span class="tag__no">Nº02</span><span class="tag__txt" data-scramble>Ver expedientes</span><span class="tag__arr">↓</span></a>
+            </div>
+            <ul class="hero__proof" data-ph1-fade>
+              <li><b>3×</b><span>Awwwards</span></li>
+              <li><b>10</b><span>Años</span></li>
+              <li><b>24H</b><span>Respuesta</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- fase 2 -->
+        <div class="ph ph--2" data-ph2 aria-hidden="true">
+          <p class="rec u"><i></i>REC · Pasillo 02 · <span data-tc>00:00:00</span></p>
+          <p class="ph2__k u">Ojo, que vienen</p>
+          <p class="ph2__t"><span>Dos tipos.</span><span>Un estudio.</span><span class="gam">Ningún miedo.</span></p>
+        </div>
+
+        <!-- fase 3 -->
+        <div class="ph ph--3" data-ph3>
+          <p class="ph3__t"><span>¿Damos</span><span>el golpe?</span></p>
+          <a href="#contacto" class="round" data-preselect="" data-cursor="Vamos"><span>Pedir<br />propuesta</span><i>→</i></a>
+        </div>
+
+        <p class="hero__hint u" data-hint><span>Baja despacio</span><i></i></p>
+      </div>
+    </section>
+
+    <!-- ===================== MARQUEE ===================== -->
+    <div class="band" aria-label="Servicios">
+      <div class="mq" data-mq>
+        <div class="mq__t">
+          <span>Estrategia</span><i>✳</i><span>Branding</span><i>✳</i><span>Web</span><i>✳</i><span>Packaging</span><i>✳</i><span>Campañas</span><i>✳</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== MANIFIESTO ===================== -->
+    <section class="mani" data-theme-section="light" data-chapter-name="Sin humo">
+      <div class="row-lbl u"><span>(01)</span><span>Sin humo</span><span class="hide-m">Declaración</span><span>Pág. 01</span></div>
+      <p class="mani__t" data-mani>
+        Si vienes a por <span class="red" data-red>un logo, una web y unas redes</span>, para un segundo. Primero entendemos qué le pasa a tu negocio. Después diseñamos la marca que lo arregla. Y luego medimos si ha funcionado. <i class="gam">Con método, con gracia</i> y sin humo.
+      </p>
+      <div class="mani__foot">
+        <p>Somos BUAS: un calvo y un canoso que llevan diez años haciendo marcas desde Murcia para clientes de toda España. Hablas con quien diseña, no con quien reenvía correos.</p>
+        <a href="#servicios" class="lnk"><span data-scramble>Qué hacemos</span><i>↓</i></a>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICIOS ===================== -->
+    <section class="svc" id="servicios" data-theme-section="dark" data-chapter-name="Servicios">
+      <div class="row-lbl u"><span>(02)</span><span>Servicios</span><span class="hide-m">Precios orientativos</span><span>Pág. 02</span></div>
+      <h2 class="h2"><span class="tk">Lo que hacemos</span> <i class="gam">(y lo que cuesta)</i></h2>
+      <p class="svc__aside">Para que no perdamos el tiempo ninguno de los dos. Cada propuesta es cerrada y por escrito.</p>
+      <ul class="svc__list" data-svc></ul>
+    </section>
+
+    <!-- ===================== TIGRE ===================== -->
+    <section class="tg" data-tiger data-theme-section="black" data-chapter-name="El tigre" aria-label="Nuestra forma de trabajar">
+      <div class="tg__pin">
+        <canvas class="tg__cv" data-tiger-cv aria-hidden="true"></canvas>
+        <p class="tg__l" data-tl><small class="u">Prueba nº 01</small><span class="tk">Cada marca</span> <i class="gam">tiene su tigre.</i></p>
+        <p class="tg__l tg__l--r" data-tl><small class="u">Prueba nº 02</small><span class="tk">La competencia.</span> <span class="tk">El lineal.</span> <i class="gam">El algoritmo.</i></p>
+        <p class="tg__l" data-tl><small class="u">Prueba nº 03</small><span class="tk">Nos ponemos el pasamontañas</span> <i class="gam">y nos pegamos con él.</i></p>
+        <p class="tg__meta u"><span data-deg>000</span>° · Escultura «El encargo»</p>
+        <div class="tg__bar"><i data-tbar></i></div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPEDIENTES ===================== -->
+    <section class="exp" id="expedientes" data-theme-section="light" data-chapter-name="Expedientes">
+      <div class="row-lbl u"><span>(03)</span><span>Expedientes</span><span class="hide-m">Casos cerrados</span><span>Pág. 03</span></div>
+      <h2 class="h2"><span class="tk">Expedientes</span> <i class="gam">cerrados con éxito</i></h2>
+      <ul class="exp__list" data-exp></ul>
+      <div class="stamp" aria-hidden="true" data-stamp><span>Caso<br />cerrado</span></div>
+    </section>
+
+    <!-- ===================== EQUIPO ===================== -->
+    <section class="team" id="equipo" data-theme-section="dark" data-chapter-name="Equipo">
+      <div class="row-lbl u"><span>(04)</span><span>Rueda de reconocimiento</span><span class="hide-m">Sospechosos habituales</span><span>Pág. 04</span></div>
+      <div class="team__stage" data-lineup>
+        <div class="ruler" aria-hidden="true" data-ruler></div>
+        <figure class="team__fig" data-cursor="¡Flash!">
+          <div class="team__imgs" data-team-imgs></div>
+          <div class="team__flash" data-flash></div>
+          <figcaption class="placard"><span class="tk">BUAS</span><span class="u">Nº 2016 · <span data-vibe-cap>Rodaje</span></span></figcaption>
+        </figure>
+      </div>
+      <div class="team__info">
+        <h2 class="h2"><span class="tk">Un calvo y un canoso.</span> <i class="gam">Ese es todo el organigrama.</i></h2>
+        <div class="team__side">
+          <p>Nos tapamos la cara porque lo importante no somos nosotros: es tu marca. Uno pregunta y otro dibuja. Después nos cambiamos.</p>
+          <div class="vibes">
+            <p class="u dim">Elige tu vibe</p>
+            <div class="vibes__opts" role="tablist" aria-label="Fotos del equipo" data-vibes></div>
+            <button type="button" class="tag tag--sm" data-shuffle><span class="tag__no">↻</span><span class="tag__txt" data-scramble>Refresh</span></button>
+          </div>
+          <dl class="suspects">
+            <div><dt class="u">Sospechoso 01</dt><dd><b>El del azul</b> Estrategia y dirección creativa. Pregunta hasta que duele.</dd></div>
+            <div><dt class="u">Sospechoso 02</dt><dd><b>El del gris</b> Diseño, dirección de arte y web. Dibuja hasta que funciona.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EL PLAN ===================== -->
+    <section class="plan" id="plan" data-theme-section="light" data-chapter-name="El plan">
+      <div class="row-lbl u"><span>(05)</span><span>El plan</span><span class="hide-m">Cuatro fases, cero sorpresas</span><span>Pág. 05</span></div>
+      <div class="plan__grid">
+        <div class="plan__sticky">
+          <p class="plan__n tk" aria-hidden="true"><span data-plan-n>01</span><small>/04</small></p>
+          <p class="plan__name tk" data-plan-name>Reconocimiento</p>
+          <div class="plan__track"><i data-plan-bar></i></div>
+        </div>
+        <ol class="plan__steps" data-plan></ol>
+      </div>
+    </section>
+
+    <!-- ===================== ANTECEDENTES ===================== -->
+    <section class="rap" data-theme-section="light" data-chapter-name="Antecedentes">
+      <div class="row-lbl u"><span>(06)</span><span>Antecedentes</span><span class="hide-m">Ficha policial</span><span>Pág. 06</span></div>
+      <div class="rap__grid">
+        <h2 class="h2"><span class="tk">Antecedentes</span><br /><i class="gam">Calidad Awwwards, trato de barrio.</i></h2>
+        <dl class="rap__list">
+          <div><dt>Menciones Awwwards</dt><i></i><dd class="tk" data-count-to="3">0</dd></div>
+          <div><dt>Años en activo</dt><i></i><dd class="tk" data-count-to="10">0</dd></div>
+          <div><dt>Horas para responderte</dt><i></i><dd class="tk" data-count-to="24">0</dd></div>
+          <div><dt>Socios (los dos encapuchados)</dt><i></i><dd class="tk" data-count-to="2">0</dd></div>
+          <div><dt>Account managers</dt><i></i><dd class="tk">0</dd></div>
+          <div><dt>Packaging: diseñamos y producimos</dt><i></i><dd class="tk">Sí</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta" data-theme-section="acc" data-chapter-name="El golpe" aria-label="Llamada a la acción">
+      <div class="mq mq--big" data-mq data-speed="0.7">
+        <div class="mq__t"><span>¿Damos el golpe?</span><i>✳</i><span>¿Damos el golpe?</span><i>✳</i></div>
+      </div>
+      <a href="#contacto" class="round round--ink" data-preselect="" data-cursor="Vamos"><span>Pedir<br />propuesta</span><i>→</i></a>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section class="ct" id="contacto" data-theme-section="dark" data-chapter-name="Contacto">
+      <div class="row-lbl u"><span>(07)</span><span>Contacto</span><span class="hide-m">Respuesta en 24 h laborables</span><span>Pág. 07</span></div>
+      <div class="ct__grid">
+        <div>
+          <h2 class="h2"><span class="tk">Cuéntanos</span> <i class="gam">qué te duele.</i></h2>
+          <p class="ct__lead">Cuatro preguntas. En 24 h laborables te escribe un socio para una llamada de 30 minutos. En 5 días tienes propuesta cerrada.</p>
+          <div class="sent" aria-live="polite">
+            <p class="u dim">Declaración (se escribe sola)</p>
+            <p class="sent__t" data-sentence>Hola BUAS, soy <b data-s="name">alguien con prisa</b><span> de <b data-s="company">una empresa genial</b></span>. Necesito <b data-s="services">ayuda</b>, con un presupuesto de <b data-s="budget">aún por ver</b>, para <b data-s="when">cuanto antes</b>.</p>
+          </div>
+          <dl class="ct__dl">
+            <div><dt class="u">Email</dt><dd><button type="button" class="copy" data-copy="hola@buas.es"><span data-copy-label>hola@buas.es</span></button></dd></div>
+            <div><dt class="u">Teléfono</dt><dd>931 205 387</dd></div>
+            <div><dt class="u">Estudio</dt><dd>Santa Eulalia, Murcia</dd></div>
+            <div><dt class="u">Horario</dt><dd>L–V · 9:30–18:00 · <span data-open>—</span></dd></div>
+          </dl>
+        </div>
+
+        <form class="form" data-form novalidate>
+          <div class="form__head u"><span>Ficha de encargo</span><span>Paso <b data-step-now>1</b>/4</span></div>
+          <div class="form__bar"><i data-form-bar></i></div>
+
+          <fieldset class="step" data-step="1">
+            <legend>¿Qué necesitas?<small class="gam">Marca todo lo que aplique.</small></legend>
+            <div class="chips" data-group="services" data-multi></div>
+          </fieldset>
+          <fieldset class="step" data-step="2" hidden>
+            <legend>¿Con qué presupuesto?<small class="gam">Orientativo. No mordemos.</small></legend>
+            <div class="chips" data-group="budget"></div>
+          </fieldset>
+          <fieldset class="step" data-step="3" hidden>
+            <legend>¿Para cuándo?<small class="gam">Sé sincero, lo vamos a saber igual.</small></legend>
+            <div class="chips" data-group="when"></div>
+          </fieldset>
+          <fieldset class="step" data-step="4" hidden>
+            <legend>¿Quién eres?<small class="gam">Lo último, prometido.</small></legend>
+            <div class="fields">
+              <label class="f"><input name="name" autocomplete="name" placeholder=" " /><span>Nombre *</span></label>
+              <label class="f"><input name="email" type="email" autocomplete="email" placeholder=" " /><span>Email *</span></label>
+              <label class="f"><input name="company" autocomplete="organization" placeholder=" " /><span>Empresa o web</span></label>
+              <label class="f f--w"><textarea name="message" rows="2" placeholder=" "></textarea><span>Algo más (opcional)</span></label>
+              <label class="chk"><input type="checkbox" name="privacy" /><span>Acepto que BUAS use estos datos solo para responderme.</span></label>
+            </div>
+          </fieldset>
+          <div class="step step--done" data-step="done" hidden tabindex="-1">
+            <p class="done__t tk">¡Fichado!</p>
+            <p class="done__p">Tu ficha está lista. Este prototipo no envía datos: copia tu mensaje y envíalo a <b>hola@buas.es</b>.</p>
+            <button type="button" class="tag tag--solid" data-copy-msg><span class="tag__no">⧉</span><span class="tag__txt" data-scramble>Copiar mensaje</span></button>
+          </div>
+
+          <p class="form__err u" role="alert" data-err></p>
+          <div class="form__nav" data-form-nav>
+            <button type="button" class="tag tag--sm" data-prev hidden><span class="tag__arr">←</span><span class="tag__txt" data-scramble>Atrás</span></button>
+            <button type="button" class="tag tag--solid" data-next><span class="tag__no" data-next-no>01</span><span class="tag__txt" data-next-label>Siguiente</span><span class="tag__arr">→</span></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq" id="faq" data-theme-section="light" data-chapter-name="Preguntas">
+      <div class="row-lbl u"><span>(08)</span><span>Interrogatorio</span><span class="hide-m">Lo que todo el mundo pregunta</span><span>Pág. 08</span></div>
+      <h2 class="h2"><span class="tk">Interrogatorio</span> <i class="gam">previo.</i></h2>
+      <div class="faq__list" data-faq></div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="ft" data-theme-section="black">
+    <div class="ft__addr">
+      <p>Santa Eulalia<sup class="u">37.98°N<br />1.13°W</sup> Murcia,</p>
+      <p>España <span class="box u">ES<br />30</span> desde 2016<sup class="u">BUAS®</sup></p>
+      <p>Escríbenos <button type="button" class="copy copy--big" data-copy="hola@buas.es"><span data-copy-label>hola@buas.es</span></button></p>
+    </div>
+    <div class="ft__cols u">
+      <ul><li class="dim">Menú</li><li><a href="#servicios">Servicios</a></li><li><a href="#expedientes">Expedientes</a></li><li><a href="#equipo">Equipo</a></li><li><a href="#plan">El plan</a></li></ul>
+      <ul><li class="dim">Social</li><li><a href="https://instagram.com/estudio.buas" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="https://www.behance.net" target="_blank" rel="noopener">Behance ↗</a></li><li><a href="https://www.awwwards.com" target="_blank" rel="noopener">Awwwards ↗</a></li></ul>
+      <ul><li class="dim">Estudio</li><li>L–V 9:30–18:00</li><li>Murcia <span data-clock>--:--</span></li><li><button type="button" class="nopulsar" data-nopulsar>No pulsar</button></li></ul>
+    </div>
+    <p class="ft__brand tk" aria-hidden="true" data-ft-brand>BUAS<b>!</b></p>
+    <div class="ft__bot u"><span>© <span data-year>2026</span> BUAS® · Est. 2016</span><span class="hide-m">Nos reímos de nosotros mismos. Nunca de tu negocio.</span><a href="#top">Volver arriba ↑</a></div>
+  </footer>
+
+  <!-- Expediente (overlay) -->
+  <div class="dossier" data-dossier hidden>
+    <div class="dossier__bg" data-dossier-close></div>
+    <article class="dossier__panel" role="dialog" aria-modal="true" aria-labelledby="dossier-title" tabindex="-1">
+      <button class="dossier__x u" data-dossier-close><span data-scramble>Cerrar expediente</span> ✕</button>
+      <div data-dossier-body></div>
+    </article>
+  </div>
+
+  <div class="flashfx" aria-hidden="true" data-flashfx></div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

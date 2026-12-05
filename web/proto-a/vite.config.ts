@@ -1,0 +1,7 @@
+import { defineConfig } from 'vite'
+export default defineConfig({
+  root: __dirname,
+  publicDir: '../public',
+  base: './',
+  build: { outDir: 'dist', emptyOutDir: true, target: 'es2020', assetsInlineLimit: 0 },
+})
