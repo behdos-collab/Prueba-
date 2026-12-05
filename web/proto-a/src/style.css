@@ -482,3 +482,8 @@ section:not(.hero):not(.tg):not(.band) { padding: clamp(80px, 11vw, 180px) var(-
 .flashfx { position: fixed; inset: 0; z-index: 260; background: #fff; opacity: 0; pointer-events: none; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; } }
+[hidden] { display: none !important; }
+/* censura palabra a palabra: funciona aunque la frase salte de línea */
+.red::after { display: none; }
+.red .w { background: linear-gradient(var(--ink), var(--ink)) no-repeat 0 60% / calc(var(--r, 0) * 100%) 82%; }
+.red { --r: 0; }
