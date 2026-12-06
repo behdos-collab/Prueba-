@@ -59,12 +59,25 @@ Postura de Alberto: «el método hay que hacerlo juntos, adaptado a la capacidad
 | Alberto | Preparar ejemplos de proyectos (incluido **Valverde**) para enseñárselos |
 | Ambos | Volver a reunirse la semana siguiente o la otra, en persona o por vídeo (sin fecha fijada) |
 
+## 5bis. Lo que añade el dossier de Carlos Pou (revisado el 06/12/2026)
+
+- **Qué es:** un **dossier de patrocinio** de 60 páginas firmado por G360 TEAM (julio de 2025), no un manual de marca. El análisis está en `estrategia/03_auditoria_dossier_carlos_pou.md`.
+- **Equipo según el dossier:** el mánager es **Alberto Otero**, el administrador y CEO **Vasyl Holyda** y el asesor **Pedro Antonio Mira**. **Carlos Pou figura como «Director de Branding»** y **Juan Manuel Sandoval** como responsable de marketing y comunicación.
+- **Proyectos que menciona:**
+  - El club G360 MMA y su «nueva sede» KAO MMA en Molina de Segura.
+  - Coorganizar WOW Murcia.
+  - La serie documental *From Mat To Cage*.
+  - Eventos regionales en KAO.
+- **Respaldos:** UCAM (embajador), CARM, CAR Madrid y Murcia, federaciones de lucha, Klinik PM y Warburton.
+
 ## 6. Incógnitas abiertas
 
 - El año y la confirmación real de la reserva del 20 de junio en Nueva Condomina.
 - Cifras actuales: seguidores, engagement, ventas de cursos y merch, precio de los productos.
 - El alcance del entregable de Carlos Pou.
 - Qué socio controla la web y la comunidad, y qué contratos tiene con ellos.
+- Si KAO MMA sigue siendo suyo (en la reunión dijo que vendió Molina).
+- Si Carlos Pou sigue en el equipo y qué papel tendría en la activación.
 - El reparto con los inversores de eventos y el papel de la marca.
 
 > Nota: se excluyen a propósito los datos personales sensibles que aparecen en la transcripción.

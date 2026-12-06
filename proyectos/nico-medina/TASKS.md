@@ -12,7 +12,9 @@ _Última actualización: 06/12/2026. Fuente: reunión del 12/01/2026._
 - [ ] **BUAS**: revisar la investigación pública (`research/01_investigacion_publica.md`) y validar los datos
 
 ## 🟠 Antes de la 2.ª reunión
-- [ ] Analizar el trabajo de Carlos Pou: qué sirve para la activación y qué hay que adaptar
+- [ ] **Alberto**: hablar con los socios de Tremenda de las 5 líneas de colaboración (`estrategia/04`, sección 3)
+- [ ] Decidir cómo encajar a Carlos Pou (invitarle a la sistematización o pedirle el visto bueno)
+- [ ] Preparar el boceto del media kit nuevo como pieza de entrada
 - [ ] Revisar la web actual de cursos y merch (funnel, checkout, analítica)
 - [ ] Elegir el modelo de acuerdo que se propondrá (`negocio/01_modelo_colaboracion.md`)
 - [ ] Hablar internamente con los socios de Tremenda sobre el programa o el intercambio de medios
@@ -34,3 +36,6 @@ _Última actualización: 06/12/2026. Fuente: reunión del 12/01/2026._
 ## ✅ Hecho
 - [x] Reunión inicial (12/01/2026)
 - [x] Brief estructurado del proyecto (`00_brief_reunion.md`)
+- [x] Auditoría del dossier de Carlos Pou (`estrategia/03`)
+- [x] Mapa de colaboraciones BUAS + Tremenda (`estrategia/04`)
+- [x] Investigación pública, modelo de colaboración, propuesta de activación, concepto de eventos y mensajes
