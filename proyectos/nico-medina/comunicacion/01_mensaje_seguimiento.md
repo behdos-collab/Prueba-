@@ -20,6 +20,18 @@
 
 ---
 
+## (a2) Variante para retomar el contacto (usar si no habéis hablado desde enero de 2026)
+
+> Ey Nico! Soy Alberto, de BUAS. Hace tiempo que hablamos de tu marca, de la comunidad y de los eventos, y me quedé con ganas de hacer algo juntos 🥊
+>
+> Me imagino que desde entonces se han movido muchas cosas. ¿Cómo va todo? ¿Lanzasteis por fin la comunidad? ¿Sigue en pie lo de Nueva Condomina?
+>
+> Te he estado dando vueltas y tengo una propuesta para empezar con poco riesgo para ti. ¿Nos tomamos un café el [martes DD/MM] o el [jueves DD/MM]? Si me pasas antes el material de Carlos Pou, voy con el trabajo hecho.
+>
+> Un abrazo, crack!
+
+---
+
 ## (b) Email completo a Nico
 
 **Asunto:** Lo que hablamos + próximos pasos
