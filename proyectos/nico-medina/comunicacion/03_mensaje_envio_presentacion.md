@@ -1,13 +1,13 @@
 # Mensaje para enviar la presentación a Nico (borrador)
 
-> Ey Nico! Te paso lo que te comenté: una presentación con nuestra lectura de tu marca y de tus proyectos 🥊
+> Ey Nico! Te paso un resumen de lo que hablamos y de cómo lo vemos nosotros 🥊
 >
-> Te vamos a ser sinceros: tienes una base buena, pero tu marca todavía no está a la altura de tu carrera. Te enseñamos por qué, cómo lo hacen otros atletas y qué podemos hacer juntos en cada proyecto: la marca, el gimnasio, la academia, los eventos.
+> Tiene cuatro partes: lo que hablamos en la reunión, nuestra lectura sincera de tu marca, lo que podemos hacer juntos y las preguntas que queremos resolver contigo en la próxima reunión.
 >
-> Al final hay una tabla con lo que tenemos que aclarar. Si le echas un ojo antes, la próxima reunión la aprovechamos al máximo. ¿Te va bien el [día] a las [hora]?
+> No hace falta que traigas todo respondido, pero si le echas un ojo a las preguntas, la próxima vez salimos con un plan. ¿Te va bien el [día] a las [hora]?
 >
 > [ENLACE]
 >
 > Un abrazo, crack!
 
-Antes de enviarlo: compartir la presentación desde el menú Share (ahora es privada) y pegar el enlace.
+Antes de enviarlo: compartir la presentación desde el menú Share (ahora es privada), pegar el enlace y poner fecha en la diapositiva 21.
