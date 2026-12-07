@@ -147,3 +147,24 @@ Leyenda de prioridad: 🟢 empezar ya · 🟡 a 3-6 meses · 🔵 apuesta grande
 4. ¿*From Mat To Cage* existe ya? ¿Hay material grabado?
 5. ¿Qué patrocinadores ha conseguido el dossier actual?
 6. ¿Cómo está la relación con Warburton? ¿Es patrocinio, amistad o hay posibilidad de una colaboración comercial?
+
+---
+
+## 5. Enfoque web y producción (añadido 07/12/2026)
+
+La web es el centro de cada proyecto. Cada propuesta a Nico incluye su pieza web, además de las campañas y la producción.
+
+| Proyecto | Marca | Web | Producción |
+|---|---|---|---|
+| Marca personal | Sistema de marca a partir del trabajo de Carlos Pou | **Landing personal** o presentación web | Sesiones de foto y vídeo, plantillas para redes |
+| G360 MMA | **Restyling** de la marca del club | **Web de captación**: horarios, clase de prueba, altas | Señalética, equipación, lona de la jaula |
+| Academia y cursos | **Marca de la academia** | **Web con compra de cursos**, área de alumnos, conexión con Skool y tienda | Trailers y portadas de curso |
+| Eventos | Naming e identidad | **Web de entradas** y del ranking | Cartelería y gráficos de retransmisión |
+| Patrocinios | Paquetes por niveles | **Media kit web** enlazable | Datos actualizados |
+| Documental y merch | Identidad de la serie | **Tienda** y cápsula | Cortes para redes |
+
+**Campañas:** de activación (lanzamientos), de seguimiento (siempre activas: contenido, email, retargeting) y creativas (ideas de marca).
+
+**Proveedores que coordina BUAS:** fotografía, vídeo y edición, imprenta y textil, desarrollo web y producción de eventos.
+
+**Presentación para Nico:** https://claude.ai/artifact/7o7AQVSQHMgeW14hDX3XWZ (privada hasta que se comparta).
