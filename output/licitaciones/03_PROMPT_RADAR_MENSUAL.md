@@ -17,7 +17,8 @@ que BUAS pueda ganar y le interese hacer, y dejar un informe accionable en el re
 ANTES DE EMPEZAR
 1. Lee output/licitaciones/02_GUIA_RADAR_LICITACIONES.md (criterios, tamaños, descartes) y
    data/buas_servicios.json (servicios y portfolio).
-2. Lee el informe del mes anterior en output/radar/ (si existe) para no repetir y para
+2. Lee data/buas_perfil_licitador.json (capacidad real y filtros duros).
+3. Lee el informe del mes anterior en output/radar/ (si existe) para no repetir y para
    actualizar el estado de las que seguían abiertas.
 
 DÓNDE BUSCAR (en este orden; si una fuente bloquea el acceso, anótalo y sigue con la siguiente)
@@ -32,20 +33,19 @@ DÓNDE BUSCAR (en este orden; si una fuente bloquea el acceso, anótalo y sigue 
 - NO intentes descargar contrataciondelestado.es (bloquea los accesos automáticos):
   copia sus enlaces para que el equipo los abra a mano.
 
-QUÉ ENTRA (filtro)
-- Encaja con: campañas creativas/institucionales, diseño gráfico/editorial, identidad de marca,
-  webs, contenido/redes CON creatividad, señalética/PLV/stands con diseño.
-- Importe sin IVA entre 3.000 € y 150.000 € (las mayores solo si admiten lotes o UTE).
-- Prioridad geográfica: Región de Murcia > Comunidad Valenciana > Andalucía oriental >
-  turismo y cultura de cualquier lugar > resto.
-- Sistemas dinámicos de adquisición (SDA) abiertos para diseño o comunicación: siempre se incluyen.
-
-QUÉ SE DESCARTA (indicando el motivo en una línea)
-- Compra de medios pura, agencia de medios, espacios publicitarios.
-- Euskera o catalán obligatorio en la producción; presencia física diaria fuera de Murcia.
-- Eventos de logística pesada; software o plataformas tecnológicas grandes.
-- Plazo que cierra en menos de 5 días (se listan aparte como "demasiado tarde", por si interesan
-  de cara al futuro).
+FILTRO DURO (antes de listar nada)
+Lee data/buas_perfil_licitador.json y aplícalo licitación por licitación, en este orden:
+1. ¿El núcleo del servicio está en "servicios_que_si"? Si el núcleo es algo de
+   "servicio_no_adecuado" (aunque lleve algo de diseño de complemento) → descarte.
+2. Importe anual = presupuesto sin IVA / años de duración (sin prórrogas). Tiene que estar entre
+   importe_anual_min e importe_anual_max (calculado con la facturación real si está rellena;
+   si no, con valores_por_defecto). Si hay lotes, evalúa cada lote por separado.
+3. Estructura: ni dedicación exclusiva o presencial fuera de Murcia, ni más de 1 persona a jornada
+   completa, ni idioma cooficial obligatorio, ni clasificación obligatoria, ni certificaciones que no tenemos.
+4. Plazo: al menos dias_minimos_hasta_cierre días hasta el cierre.
+5. Rentabilidad: peso del precio ≤ peso_precio_max_pct; subcontratación estimada ≤ subcontratacion_max_pct.
+Si falta un dato decisivo y todo lo demás encaja → 🟡. Si no hay dudas y todo encaja → 🟢. Cualquier descarte → 🔴.
+Ante la duda entre 🟡 y 🔴, elige 🔴: preferimos 5 buenas a 30 dudosas.
 
 PARA CADA CANDIDATA, RECOGE
 Expediente · objeto · órgano · importe sin IVA y valor estimado · plazo (día y hora) ·
@@ -54,15 +54,16 @@ solvencia si aparece · enlace del agregador + enlace oficial de PLACSP ·
 semáforo 🟢/🟡/🔴 · servicio BUAS al que corresponde · por qué en una frase.
 
 ENTREGABLE
-Crea output/radar/AAAA-MM.md con este formato y este tono (directo, claro, con algo de chispa;
+Crea output/radar/AAAA-MM-DD.md con este tono (directo, claro, con algo de chispa;
 nada de jerga de consultora):
-  1. "En una frase": cuántas hay, cuál es la mejor y por qué.
-  2. Tabla 🟢 VAMOS (ordenadas por fecha de cierre).
-  3. Tabla 🟡 MIRAR PLIEGO.
-  4. Sistemas dinámicos y acuerdos marco abiertos.
-  5. Demasiado tarde (cerraban en menos de 5 días) y descartadas, con el motivo en una línea.
-  6. Estado de las del mes anterior (siguen abiertas / cerradas / adjudicadas a X por Y €).
-  7. Próximos pasos con fechas internas (lectura de pliego, entrega interna 2 días antes del cierre).
+  1. "En una frase": cuántas pasan el filtro, cuál es la mejor y por qué.
+  2. 🟢 VAMOS (por fecha de cierre), incluyendo el importe anual calculado y la regla de solvencia estimada.
+  3. 🟡 MIRAR PLIEGO, indicando QUÉ dato falta.
+  4. Sistemas dinámicos y acuerdos marco que pasan el filtro.
+  5. Filtradas: SOLO un recuento por motivo (p. ej. "12 compra de medios, 7 demasiado grandes,
+     4 euskera/catalán"). No se detallan una a una.
+  6. Estado de las 🟢/🟡 del radar anterior.
+  7. Próximos pasos con fechas internas.
   8. Fuentes consultadas y fuentes que fallaron.
 Todos los importes, sin IVA. Señala como "sin verificar en PLACSP" cualquier dato que venga solo de un agregador.
 No inventes datos: si un campo no aparece, escribe "—".

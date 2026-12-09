@@ -1,0 +1,130 @@
+{
+  "_nota": "Perfil de capacidad de BUAS como licitador, con datos reales de FacturaDirecta a 1/12/2026. El radar lo usa como FILTRO DURO.",
+  "empresa": {
+    "sede": "Murcia",
+    "equipo_interno_personas": 2,
+    "colaboradores_habituales": [
+      "Gallut Estudio (diseño)",
+      "fotografía/audiovisual freelance",
+      "imprenta y rotulación (Truyol Digital, Adhesivos Romero)"
+    ],
+    "rolece_inscrita": null,
+    "seguro_rc_profesional_eur": null,
+    "certificado_digital": null,
+    "forma_juridica": "Comunidad de bienes (BUAS C.B., NIF E05545108)",
+    "socios": 2,
+    "empleados": 0
+  },
+  "solvencia": {
+    "facturacion_anual_eur": {
+      "2022": 53897,
+      "2023": 55111,
+      "2024": 79488,
+      "2025": 78808,
+      "2026_a_1_dic": 74403
+    },
+    "mejor_anyo": {
+      "anyo": "2024",
+      "eur": 79488
+    },
+    "trabajos_por_tipo_mejor_anyo_eur": {
+      "diseno_grafico_rrss_CPV_79822500": {
+        "2024": 44526,
+        "2025": 40790,
+        "2026": 42728
+      },
+      "desarrollo_web_CPV_72413000": {
+        "2024": 43133,
+        "2025": 48392,
+        "2026": 23190
+      }
+    },
+    "trabajos_publicos_certificables": [
+      {
+        "cliente": "Consorcio para el Desarrollo Económico de la Vega Baja (Convega)",
+        "eur": {
+          "2024": 5240,
+          "2025": 210,
+          "2026": 2000
+        }
+      },
+      {
+        "cliente": "Ayuntamiento de Ceutí",
+        "eur": {
+          "2026": 1000
+        }
+      },
+      {
+        "cliente": "Escuela de Arte de Murcia",
+        "eur": {
+          "2024": 200
+        }
+      }
+    ],
+    "nota": "Ajuntament d'Elx no aparece facturado en 2022-2026: no sirve para solvencia de los últimos 3 años."
+  },
+  "valores_por_defecto": {
+    "_obsoleto": "Ya hay datos reales; se usan los de solvencia."
+  },
+  "reglas_capacidad": {
+    "importe_anual_max_eur": 53000,
+    "importe_anual_min_eur": 3000,
+    "calculo_importe_anual": "presupuesto base sin IVA / duración en años (sin contar prórrogas)",
+    "dedicacion_max_exclusiva_personas": 1,
+    "dias_minimos_hasta_cierre": 7,
+    "subcontratacion_max_pct_estimada": 40,
+    "peso_precio_max_pct": 60,
+    "_calculo_max": "79.488 € (mejor año) / 1,5 ≈ 53.000 €/año sin IVA",
+    "trabajos_similares_max_anual_eur": "Diseño ≈ 44.500 €/año, web ≈ 48.400 €/año: se cumple la solvencia técnica habitual (70 % del valor anual) hasta unos 63.000 €/año por tipo"
+  },
+  "servicios_que_si": [
+    "Campaña creativa institucional o de sensibilización (concepto + piezas + adaptaciones)",
+    "Diseño gráfico, editorial, maquetación, infografía, ilustración",
+    "Identidad visual / marca (de destino, evento, programa, festival, institución)",
+    "Web institucional, landing, microsite, tienda online pequeña",
+    "Contenidos y redes CON peso creativo (diseño, motion, vídeo), no solo publicar",
+    "Motion graphics, vídeo corto, piezas con IA",
+    "Señalética, rótulos, PLV, stands o expositores con diseño propio",
+    "Packaging y material promocional con diseño",
+    "Estrategia o plan de marca / comunicación"
+  ],
+  "descarte_automatico": {
+    "servicio_no_adecuado": [
+      "Compra de medios, agencia de medios, inserciones, cesión o explotación de espacios publicitarios",
+      "Gabinete de prensa, redacción periodística, cobertura de actos, notas de prensa como núcleo",
+      "Community management de publicación diaria sin creatividad",
+      "Organización y logística de eventos (escenarios, sonido, catering, azafatas, viajes)",
+      "Software a medida grande, plataformas, integraciones, apps complejas, mantenimiento TI",
+      "Suministro o impresión pura sin diseño (papelería, merchandising de catálogo, imprenta)",
+      "Traducción, consultoría jurídica o administrativa, formación",
+      "Estudios de mercado, encuestas, análisis de datos"
+    ],
+    "estructura_no_asumible": [
+      "Importe anual por encima de importe_anual_max (salvo lotes asumibles: entonces se evalúa el lote)",
+      "Personal adscrito en exclusiva o presencial en las instalaciones del cliente fuera de la Región de Murcia",
+      "Más de 1 persona a dedicación completa",
+      "Idioma cooficial obligatorio en la producción (euskera, catalán, gallego), salvo una adaptación puntual",
+      "Clasificación empresarial obligatoria (sin alternativa de solvencia)",
+      "Requisitos de certificaciones que BUAS no tiene (ENS, ISO 27001, etc.) como condición de acceso",
+      "Plazo de presentación inferior a dias_minimos_hasta_cierre"
+    ],
+    "rentabilidad": [
+      "Peso del precio por encima de peso_precio_max_pct (es una subasta)",
+      "Se estima que más de subcontratacion_max_pct del trabajo no lo hace BUAS"
+    ]
+  },
+  "prioridad_geografica": [
+    "Región de Murcia",
+    "Comunidad Valenciana (Alicante, Vega Baja)",
+    "Andalucía oriental",
+    "Turismo y cultura en cualquier lugar",
+    "Resto de España"
+  ],
+  "semaforo": {
+    "verde": "Servicio de la lista servicios_que_si, cumple TODAS las reglas_capacidad con los datos disponibles y no toca ningún descarte.",
+    "amarillo": "Encaja en servicio y tamaño, pero falta un dato decisivo (solvencia, criterios, presencialidad) que solo está en el pliego.",
+    "rojo": "Cualquier descarte_automatico. NO se detalla en el informe: solo se cuenta por motivo.",
+    "nota": "Una licitación con importe anual entre 53.000 € y 80.000 € solo puede ser 🟡 si admite UTE con otra empresa o integración de solvencia con medios externos (art. 75 LCSP)."
+  },
+  "aviso_forma_juridica": "Las comunidades de bienes no tienen personalidad jurídica y, según la doctrina de la Junta Consultiva de Contratación, en procedimientos abiertos no pueden licitar como tales: o se presentan los dos socios como unión temporal (compromiso de UTE, cada uno con su capacidad) o se constituye una S.L. En contratos menores muchos ayuntamientos sí contratan con C.B. (Ceutí 2026). Verificar en cada pliego."
+}

@@ -2,9 +2,20 @@
 
 Datos tomados de agregadores (licitalia, infoconcurso). Los pliegos hay que descargarlos a mano de la Plataforma de Contratación (PLACSP), que bloquea el acceso automático.
 
-## Resumen
-| # | Licitación | Importe s/IVA | Cierre | Cómo se puntúa | Veredicto |
-|---|---|---|---|---|---|
+## Resumen (actualizado con la facturación real de BUAS C.B.)
+Datos BUAS: mejor año 2024 con 79.488 €; diseño gráfico 44.526 € (2024); web 48.392 € (2025); 2 socios sin empleados.
+⚠️ **BUAS es una comunidad de bienes.** En procedimientos abiertos normalmente no puede licitar como tal: o se presentan los dos socios como UTE (unión temporal) o se constituye una S.L. Consultad con vuestra gestoría ANTES de presentar nada.
+
+| # | Licitación | Importe s/IVA | Cierre | Veredicto con datos reales |
+|---|---|---|---|---|
+| A | TRAGSATEC: material gráfico, 4 publicaciones | 143.266,56 € | 15/12, 14:00 | 🔴 **No llegamos.** La facturación sí (79.488 € ≥ 72.206 €), pero piden 72.206 € de trabajos de diseño o fotografía en un año y tenemos 44.526 €. Además, el seguro de responsabilidad civil debe cubrir 171.920 € |
+| B | ISDEFE: diseño gráfico, multimedia e infografía | 45.000 €/año | 21/12, 14:00 | 🟢 **La mejor opción.** 45.000 €/año está por debajo de nuestro máximo (53.000 €). Facturación y trabajos de diseño cumplen la regla habitual. Falta confirmar en el pliego y resolver lo de la C.B. |
+| C | Autoridad Portuaria de Cartagena | 130.000 € | 21/12 | 🟡 Solo si dura 3 años o más (~43.000 €/año). Si son 2 años (65.000 €/año), la facturación no llega |
+| D | Auditorio de Tenerife | 124.000 € | 16/12, 22:00 | 🟡 Igual: depende de la duración. Además, el plazo está muy justo |
+| E | Asturias, Salud Pública | 132.783 € | — | ⏸ Anuncio previo; además, probablemente sea demasiado grande |
+| F | Almería | 50.400 € | — | 🔴 Ficha de 2024, casi seguro ya adjudicada |
+
+---|---|---|---|---|---|
 | A | TRAGSATEC: material gráfico y divulgativo para 4 publicaciones (espacios naturales de Defensa) | 143.266,56 € | **15/12, 14:00** | 100 % automático, sin memoria | 🟢 **VAMOS**, si BUAS factura ≥ 72.206 €/año |
 | B | ISDEFE: diseño gráfico, multimedia e infografía | 45.000 € (VE 235.000 €) | **21/12, 14:00** | 40 precio + 60 automáticos, sin memoria | 🟢 **VAMOS**; falta ver la solvencia en el pliego |
 | C | Autoridad Portuaria de Cartagena: apoyo en comunicación | 130.000 € | **21/12** | Desconocido | 🟡 Interesante (Murcia). Pliego imprescindible; puede pedir presencia física o gabinete de prensa |
